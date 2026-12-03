@@ -975,6 +975,7 @@ const en = {
     closingCta: 'Get in touch',
     share: 'Share this post',
     shareCopied: 'Link copied',
+    photo: 'Photo:',
   },
 
   contactPage: {

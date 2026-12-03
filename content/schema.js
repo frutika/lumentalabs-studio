@@ -169,6 +169,7 @@ export function articleSchema(lang, post, path) {
     // hashed path (.../opengraph-image-g58prh), and that hash is not knowable
     // from here. The real per-post card is on the page as og:image either way,
     // and a missing recommended field beats a broken URL in structured data.
+    ...(post.image?.src ? { image: `${site.url}${post.image.src}` } : {}),
     author: { '@id': ORG_ID },
     publisher: { '@id': ORG_ID },
   };

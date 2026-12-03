@@ -1,6 +1,6 @@
 import { ImageResponse } from 'next/og';
 import { ogFonts } from '../../../components/OgCard';
-import OgDiagram from '../../../components/OgDiagram';
+import { ogCoverArt } from '../../../components/OgCover';
 import { postsFor, postFor, DEFAULT_LOCALE } from '../../../../content';
 
 export const size = { width: 1200, height: 630 };
@@ -15,6 +15,8 @@ export default async function Image({ params }) {
   const { slug } = await params;
   const post = postFor(slug);
   const title = post?.title || 'Lumenta Labs';
+
+  const art = await ogCoverArt(post);
 
   return new ImageResponse(
     (
@@ -60,7 +62,7 @@ export default async function Image({ params }) {
             overflow: 'hidden',
           }}
         >
-          <OgDiagram variant={post?.cover} />
+          {art}
         </div>
       </div>
     ),

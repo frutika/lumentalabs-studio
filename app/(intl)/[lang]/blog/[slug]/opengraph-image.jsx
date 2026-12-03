@@ -1,6 +1,6 @@
 import { ImageResponse } from 'next/og';
 import { ogFonts } from '../../../../components/OgCard';
-import OgDiagram from '../../../../components/OgDiagram';
+import { ogCoverArt } from '../../../../components/OgCover';
 import { allPosts, postFor, postLang, getDict, DEFAULT_LOCALE } from '../../../../../content';
 import { site } from '../../../../../site.config';
 
@@ -20,6 +20,8 @@ export default async function Image({ params }) {
   const post = postFor(slug);
   const title = post?.title || site.name;
   const eyebrow = `${site.name} — ${getDict(lang).blogPage.eyebrow}`;
+
+  const art = await ogCoverArt(post);
 
   return new ImageResponse(
     (
@@ -65,7 +67,7 @@ export default async function Image({ params }) {
             overflow: 'hidden',
           }}
         >
-          <OgDiagram variant={post?.cover} />
+          {art}
         </div>
       </div>
     ),

@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import JsonLd from '../JsonLd';
-import BlogCover from '../BlogCover';
+import PostCover from '../PostCover';
 import { PageTitle } from '../text';
 import { getDict, localePath, postsFor } from '../../../content';
 import { breadcrumbSchema } from '../../../content/schema';
@@ -32,7 +32,7 @@ export default function BlogPage({ lang }) {
                   <span className="num">{formatDate(post.date, d.htmlLang)}</span>
                   <h3>{post.title}</h3>
                 </div>
-                <BlogCover variant={post.cover} title={post.title} className="card-cover" />
+                <PostCover post={post} className="card-cover" sizes="(max-width: 760px) 100vw, 400px" />
                 <p className="card-excerpt">{post.excerpt}</p>
               </Link>
             ))}

@@ -399,6 +399,7 @@ const hr = {
     closingCta: 'Javite nam se',
     share: 'Podijeli tekst',
     shareCopied: 'Poveznica kopirana',
+    photo: 'Fotografija:',
   },
 
   vodicPage: {
