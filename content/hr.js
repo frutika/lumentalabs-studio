@@ -827,7 +827,7 @@ const hr = {
       intro: [
         'n8n je alat otvorenog koda za automatizaciju. Aplikacije, baze i AI modele povezuje u vizualne radne tokove (workflowe), a može se instalirati na vlastiti server, pa podaci ne izlaze iz vaše infrastrukture.',
         'Workflow složen za popodne radi dok se ništa ne promijeni. Kad API vrati grešku ili podatak stigne u neočekivanom obliku, tiho stane. Zato gradimo workflowe s obradom grešaka, zapisom svakog izvršavanja i obavijesti kad nešto zapne.',
-        'n8n koristimo i sami, self-hosted na vlastitom serveru: workflowi pišu i objavljuju članke na blogu ove stranice i šalju besplatne vodiče onima koji ih zatraže.',
+        'n8n koristimo i sami, self-hosted na vlastitom serveru: workflowi pišu i objavljuju članke na blogu ove stranice i šalju besplatne vodiče onima koji ih zatraže. Na isti način vodimo i blog TheDogHabit o dresuri i navikama pasa: automatizirani sustav na našem serveru dvaput tjedno sam napiše i objavi članak, a uz svaki članak napravi i objavi kratki video na YouTubeu.',
       ],
       gets: [
         'n8n na vašem serveru ili u vašem n8n Cloud računu, u vašem vlasništvu',
