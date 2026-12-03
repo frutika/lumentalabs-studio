@@ -27,7 +27,7 @@
         "p": "Vodič pretpostavlja da već znate koji zadatak želite automatizirati. Ako to još niste odlučili, prvo odaberite proces, a tek onda alat."
       },
       {
-        "h2": "Što ova tri alata zajedničko rade"
+        "h2": "Što je zajedničko svim trima alatima"
       },
       {
         "p": "Zapier, Make i n8n rade na istom principu. Najprije se nešto dogodi: stigne narudžba, netko ispuni formu ili dođe e-mail. Alat zatim odradi niz koraka. Preuzme podatak, preoblikuje ga i pošalje u drugi sustav. Takav niz zove se workflow ili radni tok. U sva tri alata slažete ga vizualno, od blokova, bez pisanja cijelog programa."
@@ -104,7 +104,7 @@
         "h2": "Prije alata: dva pitanja koja štede novac"
       },
       {
-        "p": "Prvo, provjerite postoji li gotov dodatak. Ako webshop i dostavna služba već imaju službenu vezu, uključite nju. Tada vam ne treba ni Zapier, ni Make, ni n8n."
+        "p": "Prvo, provjerite postoji li gotov dodatak. Ako webshop i dostavna služba već imaju službenu vezu, uključite nju. Tada vam ne treba ni Zapier ni Make ni n8n."
       },
       {
         "p": "Drugo, provjerite je li proces stabilan. Ako se način rada mijenja svaki mjesec, prvo ga posložite. Automatizacija kaosa daje brži kaos, a svaku promjenu procesa morat ćete prepisati i u workflow."
@@ -113,7 +113,7 @@
         "p": "Ako vam nakon oba pitanja alat ipak treba, počnite s jednim workflowom. Izmjerite koliko vremena oslobađa, pa tek onda dodajte sljedeći. Tako ćete vidjeti stvarni broj izvršavanja i stvarni trošak, a odluku o alatu donijeti na brojkama umjesto na dojmu."
       },
       {
-        "p": "U Lumenta Labsu n8n koristimo i sami, self-hosted na vlastitom serveru. Naši workflowi pišu i objavljuju članke na blogu i šalju besplatne vodiče onima koji ih zatraže. Tvrtkama koje žele n8n bez brige o serveru postavljamo ga od 600 €, a workflow po mjeri s obradom grešaka stoji 1.500 – 3.500 €. Ako posao već rješava gotov dodatak u alatu koji koristite, reći ćemo vam to prije ponude."
+        "p": "U Lumenta Labsu n8n koristimo i sami, self-hosted na vlastitom serveru. Naši workflowi pišu i objavljuju članke na ovom blogu i šalju besplatne vodiče onima koji ih zatraže. Na isti način vodimo i blog TheDogHabit o dresuri i navikama pasa: automatizirani sustav na našem serveru dvaput tjedno sam napiše i objavi članak, a uz svaki članak napravi i objavi kratki video na YouTubeu. Tvrtkama koje žele n8n bez brige o serveru postavljamo ga od 600 €, a workflow po mjeri s obradom grešaka stoji 1.500 – 3.500 €. Ako posao već rješava gotov dodatak u alatu koji koristite, reći ćemo vam to prije ponude."
       },
       {
         "links": [
@@ -136,6 +136,11 @@
             "text": "Integracija poslovnih sustava",
             "href": "/hr/services/integracija-sustava",
             "note": "Kad dva sustava trebaju sama razmjenjivati podatke"
+          },
+          {
+            "text": "TheDogHabit",
+            "href": "https://thedoghabit.com",
+            "note": "Blog o psima koji automatizacija piše i objavljuje sama"
           }
         ]
       }
