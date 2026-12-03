@@ -1,5 +1,147 @@
 [
   {
+    "slug": "zapier-make-ili-n8n-kako-odabrati-alat",
+    "services": [
+      "ai",
+      "integrations"
+    ],
+    "lang": "hr",
+    "cover": "guide",
+    "title": "Zapier, Make ili n8n: kako odabrati alat za automatizaciju",
+    "description": "Zapier, Make ili n8n? Praktičan vodič za male tvrtke: kad su gotovi alati dovoljni, kad se isplati n8n i što svaki workflow mora imati.",
+    "date": "2026-12-03",
+    "tags": [
+      "n8n",
+      "automatizacija",
+      "alati"
+    ],
+    "excerpt": "Sva tri alata rade sličnu stvar. Razlikuju se po tome gdje vam žive podaci, tko ih održava i koliko raste račun kad automatizacija počne raditi puno.",
+    "body": [
+      {
+        "p": "Kad se u maloj tvrtki prvi put spomene automatizacija, razgovor brzo skrene na alate. Netko je čuo za Zapier, netko je vidio Make u videu na YouTubeu, a netko tvrdi da ozbiljni timovi koriste n8n. Sva tri rade sličnu stvar. Razlikuju se po tome tko ih održava, gdje vam žive podaci i kako raste račun kad automatizacija počne raditi puno."
+      },
+      {
+        "p": "Ovaj vodič ne proglašava pobjednika. Cilj je da nakon čitanja znate koja pitanja postaviti sebi prije nego što otvorite račun. Tako ne potrošite mjesec dana na alat koji će vam za pola godine biti premalen ili prevelik."
+      },
+      {
+        "p": "Vodič pretpostavlja da već znate koji zadatak želite automatizirati. Ako to još niste odlučili, prvo odaberite proces, a tek onda alat."
+      },
+      {
+        "h2": "Što ova tri alata zajedničko rade"
+      },
+      {
+        "p": "Zapier, Make i n8n rade na istom principu. Najprije se nešto dogodi: stigne narudžba, netko ispuni formu ili dođe e-mail. Alat zatim odradi niz koraka. Preuzme podatak, preoblikuje ga i pošalje u drugi sustav. Takav niz zove se workflow ili radni tok. U sva tri alata slažete ga vizualno, od blokova, bez pisanja cijelog programa."
+      },
+      {
+        "p": "Razlike su u onome što se ne vidi na prvom ekranu. Važno je gdje se workflow izvršava, kako se naplaćuje i koliko složenu logiku podnosi prije nego što postane nespretan."
+      },
+      {
+        "h2": "Kad su Zapier ili Make sasvim dovoljni"
+      },
+      {
+        "p": "Za nekoliko jednostavnih veza Zapier ili Make često su najbolji izbor. Brže se postave, nema servera o kojem treba brinuti, a za popularne aplikacije već postoje gotove veze. Vjerojatno su dovoljni ako vrijedi većina od sljedećeg:"
+      },
+      {
+        "ul": [
+          "Imate nekoliko workflowa, a ne desetke.",
+          "Svaki workflow ima malo koraka i malo grananja.",
+          "Workflowi se ne pokreću više puta na minutu.",
+          "Podaci koje šaljete smiju prolaziti kroz vanjski servis.",
+          "Nitko u tvrtki ne želi brinuti o serveru."
+        ]
+      },
+      {
+        "p": "Obje usluge plaćaju se pretplatom koja ovisi o tome koliko se posla izvrši. Dok je toga malo, račun je mali. Zato na početku procijenite koliko će se puta mjesečno workflow pokrenuti. Ako jedna narudžba pokreće pet koraka, a narudžbi je stotine dnevno, brojka brzo raste."
+      },
+      {
+        "h2": "Kad se isplati n8n"
+      },
+      {
+        "p": "n8n je alat otvorenog koda koji aplikacije, baze i AI modele povezuje u vizualne workflowe. Može raditi u n8n Cloudu ili na vašem vlastitom serveru. Najčešće se isplati u ovim situacijama:"
+      },
+      {
+        "ul": [
+          "Izvršavanja je puno, pa bi pretplata vezana uz njihov broj postala osjetna stavka.",
+          "Podaci ne smiju izlaziti iz vaše infrastrukture, na primjer podaci o kupcima ili dokumenti.",
+          "Workflow treba logiku koju gotovi alati teško podnose: petlje, složene uvjete ili obradu podataka kodom.",
+          "AI model želite povezati s vlastitim podacima, a ne samo poslati tekst u gotovu integraciju."
+        ]
+      },
+      {
+        "p": "Ta fleksibilnost ima cijenu: netko mora razumjeti ono što je složeno. Prvi workflow u n8n-u nije teži nego u drugim alatima. No n8n dopušta više, pa se može i više zakomplicirati."
+      },
+      {
+        "h2": "Self-hosted ili n8n Cloud"
+      },
+      {
+        "p": "Ako se odlučite za n8n, sljedeće je pitanje gdje će raditi. Self-hosted znači da ga instalirate na vlastiti server. Podaci tada ostaju kod vas, a za interne potrebe tvrtke ne plaćate licencu. Server ili VPS obično stoji 5 – 20 € mjesečno."
+      },
+      {
+        "p": "U toj se računici lako previdi održavanje. Server treba HTTPS, zaštićen pristup sučelju i redovitu sigurnosnu kopiju. n8n često izlazi u novoj verziji, a aplikacije s kojima se povezuje mijenjaju svoje API-je. Bez održavanja workflow prije ili kasnije stane."
+      },
+      {
+        "p": "n8n Cloud nema servera za održavanje, ali se plaća mjesečno. Grubo pravilo glasi ovako. Ako nitko u tvrtki neće brinuti o serveru, a podaci nisu osjetljivi, Cloud je mirniji izbor. Ako je workflowa puno ili su podaci osjetljivi, vlastiti server lakše se opravda. Uvjet je da je održavanje nečiji posao, a ne nešto što se radi usput."
+      },
+      {
+        "h2": "Što svaki workflow mora imati, bez obzira na alat"
+      },
+      {
+        "p": "Workflow složen u jedno popodne radi dok se ništa ne promijeni. Kad API vrati grešku ili podatak stigne u neočekivanom obliku, workflow tiho stane. To obično primijetite tek kad se netko požali. Kvaliteta automatizacije zato manje ovisi o alatu, a više o ovih nekoliko stvari:"
+      },
+      {
+        "ul": [
+          "Obrada grešaka: unaprijed je određeno što se događa kad neki korak ne uspije.",
+          "Zapis svakog izvršavanja, da se zna gdje je nešto zapelo.",
+          "Obavijest odgovornoj osobi kad workflow stane.",
+          "Kratak opis: što workflow radi, odakle čita i kamo piše.",
+          "Račun i pristup na ime tvrtke, a ne na osobni e-mail nekoga tko će jednom otići."
+        ]
+      },
+      {
+        "quote": "Automatizacija koja tiho stane gora je od ručnog posla, jer ručni posao barem netko vidi."
+      },
+      {
+        "h2": "Prije alata: dva pitanja koja štede novac"
+      },
+      {
+        "p": "Prvo, provjerite postoji li gotov dodatak. Ako webshop i dostavna služba već imaju službenu vezu, uključite nju. Tada vam ne treba ni Zapier, ni Make, ni n8n."
+      },
+      {
+        "p": "Drugo, provjerite je li proces stabilan. Ako se način rada mijenja svaki mjesec, prvo ga posložite. Automatizacija kaosa daje brži kaos, a svaku promjenu procesa morat ćete prepisati i u workflow."
+      },
+      {
+        "p": "Ako vam nakon oba pitanja alat ipak treba, počnite s jednim workflowom. Izmjerite koliko vremena oslobađa, pa tek onda dodajte sljedeći. Tako ćete vidjeti stvarni broj izvršavanja i stvarni trošak, a odluku o alatu donijeti na brojkama umjesto na dojmu."
+      },
+      {
+        "p": "U Lumenta Labsu n8n koristimo i sami, self-hosted na vlastitom serveru. Naši workflowi pišu i objavljuju članke na blogu i šalju besplatne vodiče onima koji ih zatraže. Tvrtkama koje žele n8n bez brige o serveru postavljamo ga od 600 €, a workflow po mjeri s obradom grešaka stoji 1.500 – 3.500 €. Ako posao već rješava gotov dodatak u alatu koji koristite, reći ćemo vam to prije ponude."
+      },
+      {
+        "links": [
+          {
+            "text": "n8n automatizacija: postavljanje i workflowi",
+            "href": "/hr/services/n8n-automatizacija",
+            "note": "Što uključuje postavljanje self-hosted n8n-a i koliko košta"
+          },
+          {
+            "text": "Koji posao automatizirati prvi",
+            "href": "/hr/blog/koji-posao-automatizirati-prvi",
+            "note": "Kako odabrati proces prije nego što birate alat"
+          },
+          {
+            "text": "Besplatni vodiči za n8n i AI automatizaciju",
+            "href": "/hr/vodici",
+            "note": "Tri automatizacije razložene korak po korak, da ih postavite sami"
+          },
+          {
+            "text": "Integracija poslovnih sustava",
+            "href": "/hr/services/integracija-sustava",
+            "note": "Kad dva sustava trebaju sama razmjenjivati podatke"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "kako-usporediti-ponude-za-izradu-web-stranice",
     "services": [
       "websites"
