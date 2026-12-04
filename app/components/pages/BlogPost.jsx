@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import JsonLd from '../JsonLd';
-import BlogCover from '../BlogCover';
+import PostCover, { PhotoCredit } from '../PostCover';
 import ShareButton from '../ShareButton';
 import ClosingCta from '../ClosingCta';
 import { fitStyle } from '../text';
@@ -57,7 +57,8 @@ export default function BlogPost({ lang, slug }) {
 
       <section>
         <div className="wrap">
-          <BlogCover variant={post.cover} title={post.title} className="post-cover" />
+          <PostCover post={post} className="post-cover" sizes="(max-width: 1100px) 100vw, 1040px" priority />
+          <PhotoCredit post={post} label={d.blogPage.photo || 'Photo:'} />
           <div className="prose">
             {post.body.map((block, i) => <Block key={i} block={block} />)}
           </div>

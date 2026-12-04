@@ -7,6 +7,14 @@
     ],
     "lang": "hr",
     "cover": "guide",
+    "image": {
+      "src": "/media/blog/zapier-make-ili-n8n-kako-odabrati-alat.jpg",
+      "unsplashId": "m_HRfLhgABo",
+      "credit": {
+        "name": "Christopher Gower",
+        "url": "https://unsplash.com/@cgower"
+      }
+    },
     "title": "Zapier, Make ili n8n: kako odabrati alat za automatizaciju",
     "description": "Zapier, Make ili n8n? Praktičan vodič za male tvrtke: kad su gotovi alati dovoljni, kad se isplati n8n i što svaki workflow mora imati.",
     "date": "2026-12-03",
@@ -153,6 +161,14 @@
     ],
     "lang": "hr",
     "cover": "guide",
+    "image": {
+      "src": "/media/blog/kako-usporediti-ponude-za-izradu-web-stranice.jpg",
+      "unsplashId": "VnK5iT01HYQ",
+      "credit": {
+        "name": "2H Media",
+        "url": "https://unsplash.com/@2hmedia"
+      }
+    },
     "title": "Kako usporediti dvije ponude za izradu web stranice",
     "description": "Dvije ponude za web stranicu rijetko opisuju isti posao. Popis pitanja o opsegu, skrivenim troškovima, vlasništvu, brzini i održavanju.",
     "date": "2026-11-27",
@@ -283,6 +299,14 @@
     ],
     "lang": "hr",
     "cover": "guide",
+    "image": {
+      "src": "/media/blog/koji-posao-automatizirati-prvi.jpg",
+      "unsplashId": "HA-0i0E7sq4",
+      "credit": {
+        "name": "Daniel Thomas",
+        "url": "https://unsplash.com/@spintracer"
+      }
+    },
     "title": "Koji posao automatizirati prvi: kako odabrati proces koji se isplati",
     "description": "Kako u maloj tvrtki odabrati prvi proces za automatizaciju: popis zadataka, kriteriji dobrog kandidata, izračun uštede i znakovi da još niste spremni.",
     "date": "2026-11-26",
@@ -445,6 +469,14 @@
     ],
     "lang": "hr",
     "cover": "guide",
+    "image": {
+      "src": "/media/blog/integracija-webshopa-i-knjigovodstva.jpg",
+      "unsplashId": "k63Or81F8-M",
+      "credit": {
+        "name": "Rifki Kurniawan",
+        "url": "https://unsplash.com/@kurniawann"
+      }
+    },
     "title": "Webshop i knjigovodstvo: kako odlučiti treba li vam integracija",
     "description": "Kako provjeriti trebate li povezati webshop, knjigovodstvo i skladište, kada je dovoljan gotov dodatak i što pripremiti prije traženja ponude.",
     "date": "2026-11-18",
