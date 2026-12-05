@@ -811,7 +811,11 @@ a.card.linked.cover-card { padding: 0; overflow: hidden; display: flex; flex-dir
 .hit.on { opacity: 1; transform: none; }
 .hit-a { left: 14px; top: 38px; width: 62%; height: 30px; }
 .hit-b { right: 14px; top: 182px; width: 44%; height: 24px; }
-.scan { position: absolute; left: 0; right: 0; top: 4%; height: 2px; background: var(--accent); box-shadow: 0 0 18px 4px var(--beam); opacity: 0; transition: opacity .3s ease; }
+.scan { position: absolute; left: 0; right: 0; top: 4%; height: 86%; opacity: 0; transition: opacity .3s ease; }
+/* The line is drawn at the top of a box as tall as its whole run (4%..90%),
+   so it travels with translateY(100%) on the compositor instead of animating
+   top, which re-laid the paper out on every frame. */
+.scan::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: var(--accent); box-shadow: 0 0 18px 4px var(--beam); }
 .paper.scanning .scan { opacity: 1; }
 
 .run-steps { list-style: none; margin: 14px 0 0; padding: 0; font-size: 14px; }
@@ -1271,7 +1275,7 @@ a.node:hover { border-color: var(--faint); }
   .uptime-head .status-dot,
   .mini li.ready .status-dot { animation: lm-pulse 2s ease-out infinite; }
   @keyframes lm-beam { 0%, 100% { opacity: .75; } 50% { opacity: 1; } }
-  @keyframes lm-scan { 0%, 100% { top: 4%; } 50% { top: 90%; } }
+  @keyframes lm-scan { 0%, 100% { transform: none; } 50% { transform: translateY(100%); } }
   @keyframes lm-blink { 50% { opacity: 0; } }
   @keyframes lm-spin { to { transform: rotate(360deg); } }
   @keyframes lm-shimmer { to { background-position: -200% 0; } }
@@ -1424,8 +1428,13 @@ a.card.linked.cover-card { border-radius: 18px; }
    ====================================================================== */
 @property --lx { syntax: '<number>'; inherits: true; initial-value: 0; }
 
-.hero { --lx: 0; transition: --lx 1.2s cubic-bezier(.2, .7, .2, 1); }
-.hero.steered { transition-duration: .45s; }
+.hero { --lx: 0; }
+/* --lx is animated and transitioned only on the two things that read it, never
+   on .hero: a change to an inherited custom property re-styles every element
+   under it, and the hero holds the whole agent demo. Swaying it on .hero cost
+   well over a second of style work on a throttled phone. */
+.hero .stage, .hero .h1-big { transition: --lx 1.2s cubic-bezier(.2, .7, .2, 1); }
+.hero.steered .stage, .hero.steered .h1-big { transition-duration: .45s; }
 .hero .stage .beam {
   background: conic-gradient(from calc(var(--lx) * -13deg) at 50% 0%, transparent 152deg, var(--beam) 180deg, transparent 208deg);
 }
@@ -1457,7 +1466,7 @@ a.card.linked.cover-card { border-radius: 18px; }
 
 @media (prefers-reduced-motion: no-preference) {
   /* Idle: the light sways until someone takes hold of it. */
-  .hero:not(.steered) { animation: lm-sway 9s ease-in-out infinite alternate; }
+  .hero:not(.steered) .stage { animation: lm-sway 9s ease-in-out infinite alternate; }
   @keyframes lm-sway { from { --lx: -.42; } to { --lx: .42; } }
 
   .stage .floor::after { opacity: 1; animation: lm-wave 7s cubic-bezier(.5, 0, .8, .6) infinite; }
@@ -1472,6 +1481,8 @@ a.card.linked.cover-card { border-radius: 18px; }
      frame for 1.5s, which on a throttled phone pushed FCP and Speed Index back. */
   .hero .stage .beam-core { animation: lm-drop 1.1s cubic-bezier(.2, .7, .2, 1) both; }
   .hero .h1-big { animation: lm-ignite 1.4s .15s cubic-bezier(.2, .7, .2, 1) both; }
+  /* Same sway as the stage, started on the same frame, so they stay in step. */
+  .hero:not(.steered) .h1-big { animation: lm-ignite 1.4s .15s cubic-bezier(.2, .7, .2, 1) both, lm-sway 9s ease-in-out infinite alternate; }
   @keyframes lm-drop { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0); } }
   @keyframes lm-ignite { from { opacity: .3; } }
 }
