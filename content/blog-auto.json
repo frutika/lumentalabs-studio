@@ -1,5 +1,165 @@
 [
   {
+    "slug": "domena-hosting-pristupi-sto-morate-imati",
+    "services": [
+      "architecture",
+      "websites"
+    ],
+    "lang": "hr",
+    "cover": "guide",
+    "image": {
+      "src": "/media/blog/domena-hosting-pristupi-sto-morate-imati.jpg",
+      "unsplashId": "1SAnrIxw5OY",
+      "credit": {
+        "name": "Kari Shea",
+        "url": "https://unsplash.com/@karishea"
+      }
+    },
+    "title": "Domena, hosting i pristupi: što morate imati u svojim rukama",
+    "description": "Na čije je ime vaša domena, gdje su backupi i tko ima lozinke? Praktičan popis onoga što vlasnik male tvrtke treba imati prije nego nešto padne.",
+    "date": "2026-12-05",
+    "tags": [
+      "održavanje",
+      "domena i hosting",
+      "sigurnost"
+    ],
+    "excerpt": "Domena na ime bivšeg suradnika, backup na serveru koji je upravo pao, lozinka u nečijem inboxu. Evo kako to provjeriti dok je sve još ispravno.",
+    "body": [
+      {
+        "p": "Većina malih tvrtki o domeni, hostingu i lozinkama razmišlja jednom: kad se stranica radi. Nakon toga sve radi, račun za hosting stiže jednom godišnje, a tko ima pristup čemu, zna samo onaj tko je stranicu postavio. Problem se pokaže tek kad nešto stane ili kad se s tom osobom raziđete."
+      },
+      {
+        "p": "Tada se ispostavi da je domena registrirana na ime bivšeg suradnika, da je lozinka za hosting u e-mailu koji nitko ne čita i da sigurnosna kopija, ako uopće postoji, leži na istom serveru koji je upravo pao. Ništa od toga nije teško popraviti dok je sve u redu. Kad nije, svaki od tih detalja može značiti dane bez stranice, e-maila ili webshopa."
+      },
+      {
+        "p": "Ovaj vodič je popis onoga što vlasnik tvrtke treba imati u svojim rukama, bez obzira na to tko mu radi ili održava stranicu. Većinu možete provjeriti sami, u jednom popodnevu."
+      },
+      {
+        "h2": "Domena: tko je stvarno vlasnik"
+      },
+      {
+        "p": "Domena je adresa na kojoj vas kupci pronalaze, ali i temelj vašeg poslovnog e-maila. Ako je izgubite, gubite oboje. Najčešća zamka je da je domenu registrirala agencija ili poznanik, na svoje ime i svojim računom, da bude jednostavnije."
+      },
+      {
+        "ul": [
+          "Domena treba biti registrirana na vašu tvrtku ili obrt, a ne na izvođača.",
+          "Trebate vlastiti pristup računu kod registrara, ne samo obećanje da ćete ga dobiti.",
+          "Znajte datum isteka i uključite automatsku obnovu.",
+          "Kartica za obnovu treba biti vaša, ili netko mora imati podsjetnik.",
+          "Zapišite gdje se uređuju DNS zapisi, jer o njima ovise i stranica i e-mail."
+        ]
+      },
+      {
+        "p": "Ako se ispostavi da domena nije na vama, prijenos zatražite sada, dok je odnos s izvođačem dobar. Kasnije, u sporu ili kad se osoba više ne javlja, ista stvar postaje puno teža."
+      },
+      {
+        "h2": "Hosting i server: račun na vaše ime"
+      },
+      {
+        "p": "Isto pravilo vrijedi za hosting. Izvođač može upravljati serverom, ali račun kod pružatelja trebao bi glasiti na vas. Tako je vlasništvo jasno: kad promijenite izvođača, novome date pristup, umjesto da sve selite iznova."
+      },
+      {
+        "p": "Za okvir: domena i hosting za običnu poslovnu stranicu zajedno koštaju otprilike 30 do 150 eura godišnje, ovisno o pružatelju. To je trošak odvojen od izrade i dobro ga je imati pod svojim imenom."
+      },
+      {
+        "p": "Ako imate aplikaciju, a ne samo stranicu, popis je duži: baza podataka, testno okruženje, vanjski servisi za slanje e-maila ili naplatu. Svaki od njih je zaseban račun, i za svaki treba znati čiji je i tko ga plaća."
+      },
+      {
+        "h2": "Sigurnosne kopije: postoje li, gdje su i rade li"
+      },
+      {
+        "p": "Rečenicu „imamo backup” lako je izgovoriti. Korisnija su tri pitanja: koliko se često radi, gdje se sprema i kad je zadnji put netko iz njega nešto stvarno vratio."
+      },
+      {
+        "quote": "Backup koji nitko nikad nije pokušao vratiti nije backup, nego nada."
+      },
+      {
+        "p": "Kopija spremljena na istom serveru kao i stranica pomaže kad netko slučajno nešto obriše, ali ne pomaže kad padne sam server ili izgubite pristup računu. Zato kopija treba postojati i izvan servera. Za webshop ili aplikaciju s narudžbama, kopija jednom tjedno znači da u najgorem slučaju gubite tjedan podataka; dnevna ili noćna kopija je razuman minimum."
+      },
+      {
+        "p": "Zamolite onoga tko održava stranicu da jednom pokaže povrat, na testnoj kopiji, ne na živoj stranici. Ako to nije moguće, barem znate na čemu ste."
+      },
+      {
+        "h2": "Pristupi, lozinke i e-mail na domeni"
+      },
+      {
+        "p": "Svaki sustav ima nekoliko ključeva: administratorski račun stranice ili webshopa, hosting, registrar domene, e-mail, analitiku, Google Search Console, sustav plaćanja. Popis zvuči dugo, ali svaka stavka postaje hitna onog trenutka kad nešto treba promijeniti, a nitko ne zna lozinku."
+      },
+      {
+        "ul": [
+          "Svaka osoba ima vlastiti račun, umjesto jedne zajedničke lozinke za sve.",
+          "Glavni administratorski pristup ostaje kod vas, a izvođač dobiva svoj.",
+          "Lozinke čuvajte u upravitelju lozinki, ne u e-mailu ili tablici.",
+          "Uključite prijavu u dva koraka gdje god je moguće.",
+          "Kad suradnja završi, ukinite pristup isti dan."
+        ]
+      },
+      {
+        "p": "Posebno pogledajte e-mail na domeni. Zapisi SPF, DKIM i DMARC govore drugim poslužiteljima da je pošta s vaše domene doista vaša. Ako nisu postavljeni, poruke iz kontakt forme ili potvrde narudžbi mogu završavati u neželjenoj pošti, a da to nitko ne primijeti."
+      },
+      {
+        "h2": "Kod, integracije i dokumentacija"
+      },
+      {
+        "p": "Kod stranice ili aplikacije treba biti negdje gdje mu imate pristup, najčešće u repozitoriju. Ako postoji samo na računalu izvođača, svaka promjena i svaki popravak ovise o toj jednoj osobi."
+      },
+      {
+        "p": "Integracije su zasebna priča. Kad webshop šalje narudžbe u knjigovodstvo ili dostavnu službu, veza obično radi preko API ključa izdanog na nečiji račun. Zapišite koje veze postoje, na čiji su račun ključevi i tko primijeti kad veza stane. Ako jedna strana promijeni svoj API, integracija može tiho prestati raditi ili početi griješiti."
+      },
+      {
+        "p": "Dokumentacija ne mora biti debela. Dovoljan je kratak opis: što sustav radi, gdje je smješten, koji su vanjski servisi uključeni i kome se javiti kad nešto stane. Bez toga svaki novi izvođač mora sve otkrivati ispočetka, a to vrijeme plaćate vi."
+      },
+      {
+        "h2": "Kako to provjeriti u jednom popodnevu"
+      },
+      {
+        "p": "Ne trebate biti tehnički potkovani. Trebate ovaj popis i nekoliko izravnih pitanja onome tko vam danas radi ili održava stranicu."
+      },
+      {
+        "ul": [
+          "Na čije je ime registrirana domena i kad istječe?",
+          "Na čije ime glasi račun za hosting i imam li ja pristup?",
+          "Gdje se spremaju kopije i kad je zadnji put proveden povrat?",
+          "Tko ima koje pristupe i imam li ja glavni administratorski račun?",
+          "Gdje je kod i postoji li opis kako sustav radi?",
+          "Koga zovem kad stranica padne i koliko brzo se javlja?"
+        ]
+      },
+      {
+        "p": "Odgovore zapišite na jedno mjesto i ažurirajte ih kad se nešto promijeni. Ako na neko pitanje nitko ne zna odgovor, to je prva stvar koju treba riješiti, dok je sve još ispravno."
+      },
+      {
+        "h2": "Gdje se tu uklapa Lumenta Labs"
+      },
+      {
+        "p": "Kad radimo web stranicu, domena i hosting nisu u cijeni i plaćaju se zasebno; pomažemo vam ih odabrati i postaviti. Kod web aplikacija predaja ide s dokumentacijom, tako da niste zaključani uz nas."
+      },
+      {
+        "p": "Za aplikacije nudimo i tehničko održavanje: nadzor, noćne backupe s provjerom ispravnosti, nadogradnje i jedan kontakt s dogovorenim vremenom odziva, za 350 – 900 € mjesečno za jednu aplikaciju. Ako vam treba samo ažuriranje pluginova na WordPress stranici, jeftinije ćete proći drugdje."
+      },
+      {
+        "links": [
+          {
+            "text": "Održavanje i hosting web aplikacija",
+            "href": "/hr/services/odrzavanje-i-hosting-web-aplikacija",
+            "note": "Što je uključeno u održavanje i koliko košta mjesečno."
+          },
+          {
+            "text": "Izrada web stranica i webshopova",
+            "href": "/hr/services/izrada-web-stranica",
+            "note": "Što ulazi u cijenu izrade, a što se plaća zasebno."
+          },
+          {
+            "text": "Kako usporediti dvije ponude za izradu web stranice",
+            "href": "/hr/blog/kako-usporediti-ponude-za-izradu-web-stranice",
+            "note": "Na što paziti prije nego potpišete s izvođačem."
+          }
+        ]
+      }
+    ],
+    "seoTitle": "Domena, hosting i pristupi: što morate imati u rukama"
+  },
+  {
     "slug": "zapier-make-ili-n8n-kako-odabrati-alat",
     "services": [
       "ai",
