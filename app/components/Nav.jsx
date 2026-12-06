@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import LangSwitch from './LangSwitch';
+import NavCta from './NavCta';
 import Image from 'next/image';
 import { site } from '../../site.config';
 import { getDict, localePath } from '../../content';
@@ -35,7 +36,7 @@ export default function Nav({ lang }) {
           <LangSwitch lang={lang} />
           {/* Replaces the old "Contact" text link: same destination, now the
               one call to action in the header. */}
-          <Link className="btn-light" href={p('/contact')}>{d.home.ctaPrimary}</Link>
+          <NavCta lang={lang} href={p('/contact')} label={d.home.ctaPrimary} homeLabel={d.home.heroCtaPrimary} />
         </div>
       </div>
     </nav>

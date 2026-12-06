@@ -113,6 +113,19 @@ const hr = {
     lede: 'Lumenta Labs je digitalni studio iz Hrvatske za izradu web stranica, webshopova i aplikacija po mjeri te AI automatizaciju poslovnih procesa. Gradimo proizvode koji se pokrenu, koriste i rastu.',
     ctaPrimary: 'Pokreni projekt',
     ctaSecondary: 'Pogledaj što smo izgradili',
+    // Samo naslovnica: uvodni odlomak i gumbi u heroju te CTA u navigaciji na
+    // naslovnici. Ostale hrvatske stranice zadržavaju ctaPrimary u navigaciji.
+    heroLede: 'Izrađujemo web stranice, webshopove i aplikacije po mjeri te automatiziramo ručne poslove. Radimo s Vira, za klijente diljem Hrvatske.',
+    heroCtaPrimary: 'Pošaljite upit',
+    heroCtaSecondary: 'Pogledajte usluge',
+    // Kompaktan primjer web platforme odmah nakon mjerljivih rezultata. Rečenica
+    // se oslanja na work[bezmaske].built[0].
+    featured: {
+      slug: 'bezmaske',
+      label: 'Primjer web platforme',
+      text: 'Izradili smo platformu za recenzije poslodavaca u Hrvatskoj i regiji čije se stranice u Google pretrazi pojavljuju kao pravi sadržaj, a ne kao prazna ljuska.',
+      cta: 'Pogledajte projekt',
+    },
 
     wallH2: 'Svaka tvrtka prije ili kasnije udari u isti zid.',
     wallP:
