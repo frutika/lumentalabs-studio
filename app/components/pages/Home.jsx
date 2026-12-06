@@ -57,6 +57,7 @@ export default function Home({ lang }) {
   const latestPosts = h.blogH2 ? postsFor(lang).slice(0, 3) : [];
   const serviceHref = (s) => (s.slug === 'video' ? p('/services/video') : `${p('/services')}#${s.slug}`);
   const v = d.vodici;
+  const featured = h.featured ? works.find((w) => w.slug === h.featured.slug) : null;
 
   // The questions, with the two generated answers filled in: the service list
   // and the entry prices come from the same data the page prints above, so the
@@ -125,10 +126,10 @@ export default function Home({ lang }) {
             <span className="h1-kicker">{h.h1}</span>{' '}
             <span className="h1-big">{h.h1Big[0]}<em>{h.h1Big[1]}</em></span>
           </h1>
-          <p className="lede">{h.lede}</p>
+          <p className="lede">{h.heroLede ?? h.lede}</p>
           <div className="btn-row">
-            <Link className="btn" href={p('/contact')}>{h.ctaPrimary} <Arrow /></Link>
-            <Link className="btn ghost" href={p('/work')}>{h.ctaSecondary}</Link>
+            <Link className="btn" href={p('/contact')}>{h.heroCtaPrimary ?? h.ctaPrimary} <Arrow /></Link>
+            <Link className="btn ghost" href={h.heroCtaSecondary ? p('/services') : p('/work')}>{h.heroCtaSecondary ?? h.ctaSecondary}</Link>
           </div>
           <AgentRun a={h.agent} />
         </div>
@@ -166,6 +167,29 @@ export default function Home({ lang }) {
           </ul>
         </div>
       </section>
+
+      {featured ? (
+        <section className="featured" aria-labelledby="featured-name">
+          <div className="wrap">
+            <Link className="featured-card" href={p(`/work/${featured.slug}`)}>
+              <img
+                src={`/media/work/${featured.shot}.webp`}
+                alt={d.workPage.shotAlt.replace('{name}', featured.name)}
+                width="1600"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              />
+              <span className="featured-body">
+                <span className="label hot">{h.featured.label}</span>
+                <span className="featured-name" id="featured-name">{featured.name}</span>
+                <span className="featured-text">{h.featured.text}</span>
+                <span className="featured-cta">{h.featured.cta} <Arrow /></span>
+              </span>
+            </Link>
+          </div>
+        </section>
+      ) : null}
 
       <section className="h-sec wall">
         <div className="wrap">
