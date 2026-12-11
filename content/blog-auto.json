@@ -1,5 +1,154 @@
 [
   {
+    "slug": "kako-opisati-projekt-prije-upita",
+    "services": [
+      "websites",
+      "platforms"
+    ],
+    "lang": "hr",
+    "cover": "guide",
+    "image": {
+      "src": "/media/blog/kako-opisati-projekt-prije-upita.jpg",
+      "unsplashId": "9OGNpJPVMZ8",
+      "credit": {
+        "name": "Kelly Sikkema",
+        "url": "https://unsplash.com/@kellysikkema"
+      }
+    },
+    "title": "Kako opisati projekt prije prvog upita da dobijete korisnu ponudu",
+    "description": "Što napisati u prvom upitu za web stranicu, aplikaciju ili automatizaciju: problem, postojeće stanje, rok i budžet. Uz kratak predložak od pet rečenica.",
+    "date": "2026-12-11",
+    "tags": [
+      "upit za ponudu",
+      "planiranje projekta",
+      "web stranice"
+    ],
+    "excerpt": "Prvi upit odlučuje hoćete li dobiti ponudu koja odgovara na vaš problem ili tjedne dopisivanja. Ovo su četiri stvari koje u njemu trebaju stajati.",
+    "body": [
+      {
+        "p": "Mnogi projekti zapnu prije prve linije koda, već na prvom upitu. Vlasnik tvrtke napiše „trebamo novu web stranicu, koliko košta?” i dobije nekoliko ponuda koje se međusobno ne mogu usporediti. Nakon mjesec dana dopisivanja još ne zna je li ono što bi platio doista ono što mu treba."
+      },
+      {
+        "p": "Izvođač iz kratkog upita ne može znati koliko je posao velik. Zato ili pogađa, ili šalje upitnik od dvadeset pitanja, ili daje raspon toliko širok da vam ništa ne kaže. To nije loša volja. Jednostavno nema od čega krenuti."
+      },
+      {
+        "p": "Za koristan upit ne trebate tehničku specifikaciju ni znanje programiranja. Dovoljne su četiri stvari koje znate bolje od ikoga: što bi rješenje trebalo raditi, što već imate, do kada vam treba i koliko ste spremni uložiti. Ovaj vodič prolazi kroz svaku od njih."
+      },
+      {
+        "h2": "Opišite problem, a ne rješenje"
+      },
+      {
+        "p": "Najčešća zamka je upit koji počinje od rješenja: „trebamo aplikaciju”, „trebamo chatbota”, „trebamo webshop na WooCommerceu”. Rješenje koje ste sami odabrali možda je pravo, a možda i nije. Izvođač koji dobije samo naziv rješenja ponudit će upravo to i neće imati razloga pitati postoji li jednostavniji put."
+      },
+      {
+        "p": "Opis problema zvuči drukčije: „upiti s kontakt forme stižu na tri različite adrese i neki se izgube”, „svaki ponedjeljak netko dva sata prepisuje narudžbe u tablicu”, „kupci iz Njemačke otvore stranicu i odu jer je samo na hrvatskom”. Iz takve rečenice dobar izvođač vidi što se zapravo traži. Može vam reći treba li vam nova stranica, jedna integracija ili samo gotov dodatak koji već postoji."
+      },
+      {
+        "quote": "Ako u upitu stoji samo naziv rješenja, dobit ćete ponudu za to rješenje, čak i kad vam treba nešto drugo."
+      },
+      {
+        "h2": "Što bi stvar trebala raditi, običnim riječima"
+      },
+      {
+        "p": "Zamislite da rješenje već postoji i opišite jedan običan dan s njim. Tko ga otvara, što u njemu radi i što se dogodi nakon toga? Ne trebate riječi poput „backend” ili „API”. Rečenica „računovođa na kraju mjeseca preuzme sve račune u jednoj datoteci” izvođaču govori više od popisa tehnologija."
+      },
+      {
+        "p": "Pomaže ako odgovorite na nekoliko kratkih pitanja:"
+      },
+      {
+        "ul": [
+          "Tko će to koristiti: vi, vaš tim, kupci ili partneri izvan tvrtke?",
+          "Koji je jedan najvažniji posao koji mora odraditi?",
+          "Na kojim jezicima i za koja tržišta?",
+          "S kojim sustavima koje već koristite mora surađivati?",
+          "Po čemu ćete znati da radi: više upita, manje ručnog rada, manje grešaka?"
+        ]
+      },
+      {
+        "p": "Pitanje o korisnicima nije formalnost. Alat koji koristi jedan tim unutar tvrtke i sustav u koji se prijavljuju i ljudi izvan nje razlikuju se u ulogama, ovlastima i sigurnosti, a time i u cijeni. Ako to napišete odmah, nećete dobiti ponudu za projekt pogrešne veličine."
+      },
+      {
+        "h2": "Što već postoji i što s tim ne valja"
+      },
+      {
+        "p": "Rijetko se počinje od nule. Možda imate staru stranicu, webshop, Excel tablicu s deset kartica ili program koji je netko davno napravio. Napišite što je to i, još važnije, što s tim konkretno ne valja."
+      },
+      {
+        "p": "„Stranica je zastarjela” ne govori puno. „Na mobitelu se dugo učitava, a obrazac za upit nitko ne ispunjava” govori. Iz takvog opisa izvođač može procijeniti je li dovoljno popraviti brzinu i tekstove ili je jeftinije početi ispočetka. Isto vrijedi za aplikacije: ponekad se postojeći sustav isplati popraviti, a ponekad ne. To se ne može procijeniti bez opisa onoga što ga muči."
+      },
+      {
+        "p": "Navedite i alate koje koristite i ne namjeravate mijenjati, poput knjigovodstvenog programa, CRM-a ili dostavne službe. Ako se novo rješenje mora povezati s njima, to je dio opsega i utječe na cijenu. Ako znate tko drži domenu, hosting i pristupe, zapišite i to."
+      },
+      {
+        "h2": "Rok i što se događa ako ga ne bude"
+      },
+      {
+        "p": "„Što prije” nije rok. Napišite otprilike kada stvar mora biti živa i zašto baš tada: sezona, sajam ili početak kampanje. Razlog je jednako važan kao datum, jer pokazuje što je doista fiksno."
+      },
+      {
+        "p": "Dodajte i što se događa ako rok ne bude ispunjen. Ako je odgovor „ništa strašno, samo bismo voljeli prije ljeta”, izvođač ima prostora predložiti razumniji raspored. Ako je odgovor „gubimo cijelu sezonu”, izvođač zna da treba razgovarati o manjoj prvoj verziji koja stigne na vrijeme, a ostatak dolazi poslije."
+      },
+      {
+        "h2": "Budžet: i grub raspon štedi puno nagađanja"
+      },
+      {
+        "p": "Mnogi vlasnici ne žele napisati budžet jer se boje da će izvođač napuhati ponudu do tog iznosa. Taj rizik postoji, ali je obrnuti rizik veći. Bez ikakvog okvira izvođač pogađa veličinu projekta, a vi dobivate ponude različitog opsega koje ne možete ni usporediti."
+      },
+      {
+        "p": "Ne trebate točan iznos. Dovoljan je red veličine, na primjer „do dvije tisuće eura” ili „između pet i deset tisuća”. Iz toga izvođač vidi može li riješiti vaš problem u tom okviru i treba li predložiti manju prvu fazu. Može vam i iskreno reći da je za taj iznos bolji izbor gotov alat ili graditelj stranica."
+      },
+      {
+        "p": "Ako ne znate koliko takve stvari koštaju, pogledajte izvođače koji objavljuju cijene na svojim stranicama. Raspon vam neće reći konačnu cijenu, ali će vam reći jeste li u istom redu veličine."
+      },
+      {
+        "h2": "Predložak od pet rečenica"
+      },
+      {
+        "p": "Ne treba vam dokument od deset stranica. Upit iz kojeg izvođač može dati prvi ozbiljan odgovor stane u pet rečenica:"
+      },
+      {
+        "ul": [
+          "Imamo problem: (što se događa danas i koliko vas to košta u vremenu ili kupcima).",
+          "Htjeli bismo da (tko) može (što), na (kojim jezicima).",
+          "Trenutno koristimo (alate i sustave), a s time ne valja (konkretno).",
+          "Trebalo bi biti gotovo do (datum), jer (razlog); ako ne bude, (posljedica).",
+          "Okvirni budžet je (raspon)."
+        ]
+      },
+      {
+        "p": "Ne morate znati koja tehnologija, programski jezik ili platforma vam treba. To je pitanje za izvođača, a dobar izvođač objasnit će vam svoj izbor vašim riječima. Ako vam netko na ovakav upit odgovori samo popisom tehnologija, bez pitanja o vašem problemu, i to vam nešto govori."
+      },
+      {
+        "p": "I mi u Lumenta Labsu na kontakt stranici tražimo isto, gotovo istim redom: što bi stvar trebala raditi, postoji li već nešto i što s tim ne valja, kada mora biti živo i okvir budžeta. Okvirne cijene objavili smo na stranici svake usluge, da odmah znate jesmo li u istom redu veličine. Javljamo se u roku od 24 sata, a ako nismo pravi ljudi za vaš problem, reći ćemo vam to."
+      },
+      {
+        "links": [
+          {
+            "text": "Pošaljite upit",
+            "href": "/hr/contact",
+            "note": "Opišite problem običnim riječima, a mi ćemo vam reći što je potrebno."
+          },
+          {
+            "text": "Usluge i okvirne cijene",
+            "href": "/hr/services",
+            "note": "Šest usluga s početnim iznosima i opisom onoga što ulazi u koji raspon."
+          },
+          {
+            "text": "Kako usporediti dvije ponude za izradu web stranice",
+            "href": "/hr/blog/kako-usporediti-ponude-za-izradu-web-stranice",
+            "note": "Sljedeći korak nakon što ponude stignu."
+          },
+          {
+            "text": "Koji posao automatizirati prvi",
+            "href": "/hr/blog/koji-posao-automatizirati-prvi",
+            "note": "Ako vaš upit opisuje ručni posao koji se ponavlja."
+          }
+        ]
+      }
+    ],
+    "seoTitle": "Kako opisati projekt prije upita za ponudu"
+  },
+  {
     "slug": "domena-hosting-pristupi-sto-morate-imati",
     "services": [
       "architecture",
