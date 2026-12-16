@@ -1,5 +1,155 @@
 [
   {
+    "slug": "kad-excel-vise-nije-dovoljan",
+    "services": [
+      "platforms"
+    ],
+    "lang": "hr",
+    "cover": "guide",
+    "image": {
+      "src": "/media/blog/kad-excel-vise-nije-dovoljan.jpg",
+      "unsplashId": "pzjeeyl5C38",
+      "credit": {
+        "name": "Zulfugar Karimov",
+        "url": "https://unsplash.com/@zulfugarkarimov"
+      }
+    },
+    "title": "Kad Excel više nije dovoljan: znakovi da vam treba poslovna aplikacija",
+    "description": "Znakovi da je poslovna tablica postala sustav, koje jeftinije opcije provjeriti prije aplikacije po mjeri i na što paziti ako je ipak gradite.",
+    "date": "2026-12-16",
+    "tags": [
+      "aplikacije po mjeri",
+      "Excel",
+      "mala poduzeća"
+    ],
+    "excerpt": "Tablica s deset kartica i formulama koje zna popraviti samo jedna osoba nije alat, nego sustav. Kako prepoznati da ste je prerasli i što napraviti prije nego naručite aplikaciju?",
+    "body": [
+      {
+        "p": "Gotovo svaka mala tvrtka u nekom trenutku vodi dio posla u Excelu ili Google tablici: ponude, radne naloge, evidenciju zaliha, popis klijenata. Na početku je to pravi izbor. Tablica je besplatna, svi je znaju otvoriti i može se promijeniti za pet minuta."
+      },
+      {
+        "p": "Problem nastaje polako. Dodaje se kartica po kartica, formula po formula, dok tablica ne postane mjesto na kojem posao stoji, a da je nitko nije tako planirao. Tada greška u jednoj ćeliji postaje greška u ponudi ili računu, a znanje o tome kako sve radi živi u glavi jedne osobe."
+      },
+      {
+        "p": "Ovaj vodič pomaže vam procijeniti jeste li prerasli tablicu, koje jeftinije opcije provjeriti prije aplikacije po mjeri i na što paziti ako se ipak odlučite graditi."
+      },
+      {
+        "h2": "Tablica je u redu dok je alat, a ne sustav"
+      },
+      {
+        "p": "Excel je izvrstan za računanje, analizu i brze evidencije koje vodi jedna osoba. Granica se ne mjeri brojem redaka, nego time koliko toga o tablici ovisi. Čim je istodobno uređuje više ljudi, čim se podaci unose s terena ili čim iz nje izravno nastaje nešto što ide prema kupcu, tablica više nije pomoćni alat, nego dio poslovnog procesa."
+      },
+      {
+        "p": "Korisno je postaviti si jedno jednostavno pitanje: što bi se dogodilo kad bi datoteka sutra nestala ili kad bi osoba koja je održava otišla na dva tjedna godišnjeg odmora? Ako je odgovor da bi posao stao ili da nitko ne bi znao popraviti formulu, vrijedi nastaviti čitati."
+      },
+      {
+        "h2": "Znakovi da ste prerasli tablicu"
+      },
+      {
+        "ul": [
+          "Više ljudi radi u istoj datoteci i redovito netko nekome pregazi izmjene.",
+          "Postoje datoteke poput „ponude_final_v3_ispravljeno” i nitko nije siguran koja vrijedi.",
+          "Terenski tim zapisuje podatke na papir ili u poruke, a netko ih navečer prepisuje.",
+          "Formule zna popraviti samo jedna osoba.",
+          "Isti podatak ručno prenosite iz tablice u drugi program.",
+          "Ne možete reći tko je i kada promijenio neki iznos.",
+          "Kupcu ili partneru šaljete izvoz tablice jer nema drugog načina da vidi stanje."
+        ]
+      },
+      {
+        "p": "Jedan znak sam po sebi nije razlog za novu aplikaciju. Ako ih prepoznajete nekoliko i ako se isti problemi vraćaju svaki tjedan, to je trenutak za ozbiljniji razgovor o tome kako se posao zapravo vodi."
+      },
+      {
+        "h2": "Prije aplikacije po mjeri provjerite jeftinije puteve"
+      },
+      {
+        "p": "Aplikacija po mjeri rijetko je prvi korak. Prije nje isplati se provjeriti nekoliko jeftinijih rješenja, otprilike ovim redom:"
+      },
+      {
+        "ul": [
+          "Posložite tablicu: jedan list za podatke, zasebni za izračune, zaključane ćelije s formulama i padajući izbornici umjesto slobodnog unosa.",
+          "Ako je problem samo u verzijama, prijeđite na zajedničku tablicu u oblaku koja pamti povijest promjena.",
+          "Potražite gotov program za svoju djelatnost; za ponude, rezervacije, radne naloge i evidenciju klijenata postoje gotovi alati s mjesečnom pretplatom.",
+          "Ako je problem prepisivanje između dva programa koja već koristite, možda vam treba veza između njih, a ne nova aplikacija."
+        ]
+      },
+      {
+        "p": "Gotov alat ima smisla kad se vaš način rada uklapa u njegov. Aplikacija po mjeri ima smisla kad vas gotovi alati tjeraju da odustanete od načina rada koji vam je zapravo prednost, ili kad morate spajati tri različita programa da biste dobili jedan proces koji i dalje ne radi kako treba."
+      },
+      {
+        "h2": "Koliko velika aplikacija vam zapravo treba"
+      },
+      {
+        "p": "Najveći rizik kod prve poslovne aplikacije nije tehnologija, nego opseg. Lako je u isti projekt staviti sve što vas muči i dobiti nešto preskupo i presloženo. Pomaže razlikovati tri razine."
+      },
+      {
+        "p": "Alat za jedan tim koristi jedna skupina ljudi unutar firme. Ima prijavu, ali nema složene uloge ni korisnike izvan firme, i ima jednu namjenu odrađenu do kraja. Tipični primjeri su evidencija radnih naloga koju terenski tim popunjava s mobitela ili program za ponude koji zamjenjuje tablicu s deset kartica."
+      },
+      {
+        "p": "Platforma s vanjskim korisnicima je sustav kojim se koriste i klijenti, partneri ili dobavljači. Tu ulaze uloge i ovlasti, odnosno tko smije što vidjeti i mijenjati, te razmjena podataka s tuđim sustavima. To je bitno veći posao od internog alata, čak i kad ekrani izgledaju slično."
+      },
+      {
+        "p": "Sustav na kojem firma radi više nije pomoćni alat, nego mjesto na kojem se posao odvija: više tipova korisnika, promjene u stvarnom vremenu i veze s više drugih sustava. Za većinu malih tvrtki to nije prvi korak. Krenite od najmanje razine koja rješava stvarni problem, ali tražite da temelj bude postavljen tako da se kasnije može proširiti bez pisanja ispočetka."
+      },
+      {
+        "h2": "Kako ne zamijeniti jednu zamku drugom"
+      },
+      {
+        "p": "Tablica ima jednu prednost koju aplikacija nema: možete je sami promijeniti kad god želite. Kad prelazite na aplikaciju, pazite da ne dobijete sustav koji je bolji od tablice, ali vas veže uz jednog izvođača i jedan način rada."
+      },
+      {
+        "ul": [
+          "Podaci moraju ostati vaši i moraju se moći izvesti u običan format.",
+          "Tražite dokumentaciju pri predaji, kako bi drugi programer mogao nastaviti.",
+          "Unaprijed pitajte tko održava aplikaciju nakon lansiranja i koliko to košta mjesečno.",
+          "Prijenos postojećih podataka iz tablice dogovorite kao dio posla, ne naknadno.",
+          "Ako aplikaciju koristi teren, provjerite kako radi na mobitelu.",
+          "U testiranje uključite ljude koji će je stvarno koristiti, ne samo vlasnika."
+        ]
+      },
+      {
+        "quote": "Ako se vaš proces mijenja svaki mjesec, prvo ga posložite na papiru; aplikacija koja preslika nered samo ga ubrza."
+      },
+      {
+        "p": "Zato prije bilo kakve odluke zapišite što se u vašem procesu stalno mijenja, a što je godinama isto. Stabilni dio je dobar kandidat za aplikaciju. Dio koji se mijenja može još neko vrijeme ostati u tablici, i to nije neuspjeh, nego razuman redoslijed."
+      },
+      {
+        "h2": "Ako odlučite graditi"
+      },
+      {
+        "p": "Lumenta Labs radi web aplikacije po mjeri: podatkovni model, sučelje, deploy i nadzor kod jednog tima, uz predaju s dokumentacijom, tako da niste zaključani uz nas. Okvirne cijene su 6.000 – 12.000 € za alat za jedan tim, 12.000 – 28.000 € za platformu s vanjskim korisnicima i od 28.000 € za sustav na kojem firma radi. Sve cijene su bez PDV-a, a konačna ponuda ovisi o opsegu."
+      },
+      {
+        "p": "Ako vam zapravo treba prezentacijska stranica ili webshop, aplikacija po mjeri bila bi preskupa. A ako vaš problem rješava gotov alat ili jednostavna veza između dva programa, isplati se krenuti od toga."
+      },
+      {
+        "links": [
+          {
+            "text": "Izrada web aplikacija po mjeri",
+            "href": "/hr/services/izrada-web-aplikacija",
+            "note": "Što ulazi u koji raspon cijena i gdje počinje sljedeći."
+          },
+          {
+            "text": "Integracija poslovnih sustava",
+            "href": "/hr/services/integracija-sustava",
+            "note": "Kad je problem prepisivanje između programa koje već imate."
+          },
+          {
+            "text": "Koji posao automatizirati prvi",
+            "href": "/hr/blog/koji-posao-automatizirati-prvi",
+            "note": "Kako odabrati proces koji se isplati riješiti prvi."
+          },
+          {
+            "text": "Domena, hosting i pristupi",
+            "href": "/hr/blog/domena-hosting-pristupi-sto-morate-imati",
+            "note": "Što morate imati u svojim rukama kad netko gradi za vas."
+          }
+        ]
+      }
+    ],
+    "seoTitle": "Kad Excel više nije dovoljan: treba li vam aplikacija"
+  },
+  {
     "slug": "kako-opisati-projekt-prije-upita",
     "services": [
       "websites",
