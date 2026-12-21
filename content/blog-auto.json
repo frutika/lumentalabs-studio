@@ -1,5 +1,161 @@
 [
   {
+    "slug": "video-za-strano-trziste-titlovi-naracija",
+    "services": [
+      "ai"
+    ],
+    "lang": "hr",
+    "cover": "guide",
+    "image": {
+      "src": "/media/blog/video-za-strano-trziste-titlovi-naracija.jpg",
+      "unsplashId": "VW2oU66mwbc",
+      "credit": {
+        "name": "Mark Cruz",
+        "url": "https://unsplash.com/@mark_crz"
+      }
+    },
+    "title": "Video za strano tržište: titlovi, naracija ili novo snimanje?",
+    "description": "Kako postojeći video prilagoditi drugom jeziku: kada su dovoljni titlovi, kada treba naracija, gdje lokalizacija najčešće zapne i što tražiti kod isporuke.",
+    "date": "2026-12-21",
+    "tags": [
+      "video",
+      "lokalizacija",
+      "titlovi"
+    ],
+    "excerpt": "Imate dobar video na hrvatskom, a prodajete i vani. Prije nego platite novo snimanje, pogledajte što se može napraviti s materijalom koji već imate.",
+    "body": [
+      {
+        "p": "Snimili ste video o proizvodu, apartmanu ili usluzi. Na hrvatskom radi, ljudi ga gledaju i dijele. Onda dođe trenutak kad počnete prodavati u Njemačkoj, Austriji ili Sloveniji i shvatite da isti video tamo govori jezikom koji kupac ne razumije."
+      },
+      {
+        "p": "Prvi refleks često je ponovno snimanje: novi spiker, novi dan na lokaciji, nova montaža. To je i najskuplji put, a rijetko jedini. Između ponovnog snimanja i objave hrvatske verzije u inozemstvu postoji nekoliko srednjih rješenja, od titlova do naracije na jeziku tržišta."
+      },
+      {
+        "p": "Ovaj vodič pomaže vam odlučiti što od toga vam treba, gdje se lokalizacija videa najčešće pokvari i što tražiti od onoga tko je radi, bez obzira radite li to sami, s freelancerom ili sa studijem."
+      },
+      {
+        "h2": "Tri puta do stranog tržišta"
+      },
+      {
+        "p": "Kad video treba prenijeti na drugi jezik, birate između tri pristupa. Svaki ima svoje mjesto, a razlika nije samo u cijeni nego i u tome koliko posla ostaje kad dođe sljedeći jezik."
+      },
+      {
+        "ul": [
+          "Titlovi: slika i zvuk ostaju isti, a tekst na jeziku tržišta ide ispod. Najjeftinije i najbrže rješenje.",
+          "Naracija: novi glas na jeziku tržišta, smješten preko postojeće snimke. Gledatelj čuje svoj jezik, a slika ostaje netaknuta.",
+          "Ponovno snimanje: novi spiker ili voditelj pred kamerom za svako tržište. Ima smisla kad je osoba u kadru sam proizvod, na primjer u video lekciji.",
+          "Kombinacija: naracija za glavnu poruku i titlovi za sve koji gledaju bez zvuka."
+        ]
+      },
+      {
+        "p": "Ako u videu dominira slika, a govor samo objašnjava ono što se vidi, naracija i titlovi obično su dovoljni. Ako je cijeli video osoba koja govori u kameru, novi glas preko njezinih usana izgleda čudno, pa tada vrijedi razmisliti o titlovima ili, rjeđe, o novom snimanju."
+      },
+      {
+        "h2": "Titlovi trebaju uvijek, ne samo kad nema naracije"
+      },
+      {
+        "p": "Velik dio ljudi video prvi put vidi bez zvuka, u feedu na mobitelu. Za njih naracija koju ste platili jednostavno ne postoji ako nema titlova. Zato titlove ne gledajte kao jeftiniju alternativu naraciji, nego kao obavezan dio svake jezične verzije."
+      },
+      {
+        "p": "Kod titlova najviše problema ne dolazi od prijevoda, nego od tehničkih sitnica. Platforme imaju vlastita pravila o formatu i nazivu datoteke. Facebook, na primjer, odbija upload ako je naziv datoteke s titlovima pogrešan. To je vrsta greške koja ne izgleda važno dok kampanja ne krene bez titlova, a nitko ne primijeti zašto."
+      },
+      {
+        "ul": [
+          "Za svaki jezik zasebna datoteka s titlovima, ne jedan dokument sa svim jezicima.",
+          "Format koji odredišna platforma prihvaća, provjeren prije objave.",
+          "Naziv datoteke s oznakom jezika, prema pravilima platforme.",
+          "Redak titla dovoljno kratak da se pročita dok je na ekranu.",
+          "Titlovi u zasebnoj datoteci, a ne upisani u sliku, osim ako to izričito trebate."
+        ]
+      },
+      {
+        "h2": "Gdje naracija najčešće zapne"
+      },
+      {
+        "p": "Automatski alati za naraciju uglavnom rade dobro na nijemoj snimci. Problem je što većina snimaka nije nijema. Ima glazbu, voditelja, intervju ili zvuk s lokacije, i tu se jednostavna rješenja raspadaju: novi glas govori preko onoga tko već govori, a glazba guši rečenicu."
+      },
+      {
+        "ul": [
+          "Preklapanje s postojećim govorom: naracija mora znati gdje u snimci već netko priča i zaobići to.",
+          "Glazba: podloga se ne smije baciti, nego spustiti ispod glasa i vratiti u pauzama.",
+          "Duljina teksta: neki jezici trebaju više riječi za istu misao, pa prijevod koji stane na hrvatskom na drugom jeziku ne stigne do kraja kadra.",
+          "Nazivi brendova i proizvoda: prevoditelj ih rado prevede, a ne smije.",
+          "Ton glasa: glas koji zvuči kao telefonska automatika ruši dojam koji je slika izgradila."
+        ]
+      },
+      {
+        "p": "Duljina je problem koji se najčešće otkrije prekasno. Dobar scenarij naracije ne nastaje tako da se hrvatski tekst prevede pa skrati na kraju, nego tako da se duljina računa unatrag iz trajanja snimke. Tako se nigdje ne žuri i nigdje ne ostaje slika bez glasa."
+      },
+      {
+        "h2": "Prijevod nije isto što i verzija za tržište"
+      },
+      {
+        "quote": "Prijevod prenosi rečenicu, a verzija za tržište prenosi poruku."
+      },
+      {
+        "p": "Kupac u drugoj zemlji ne čita vaš tekst kao prijevod, nego kao poruku namijenjenu njemu. Ako mu se obraćate frazama koje na njegovom jeziku nitko ne koristi, video gubi vjerodostojnost iako je svaka riječ točno prevedena."
+      },
+      {
+        "p": "Prije nego naručite ili sami radite novu jezičnu verziju, prođite scenarij s nekim tko tržište poznaje. Pitanja su jednostavna: bi li ovo ovako rekao netko tko tu živi, spominjemo li cijene, jedinice ili praznike koji tamo ne vrijede, i je li poziv na kraju videa smislen za tog kupca. Isti proizvod u Hrvatskoj i u Njemačkoj može se kupovati iz drugih razloga, pa naglasak u naraciji ne mora biti isti."
+      },
+      {
+        "h2": "Što tražiti kod isporuke"
+      },
+      {
+        "p": "Lokalizacija videa nije jednokratan posao. Prije ili kasnije promijenit ćete cijenu, dodati novi jezik ili ispraviti jednu rečenicu. Hoće li to biti sat posla ili novi projekt, ovisi o tome što ste dobili na kraju prvog."
+      },
+      {
+        "ul": [
+          "Gotov master po jeziku, bez ponovnog kodiranja vaše slike.",
+          "Titlove po jeziku, u formatu i s nazivom koji platforma prihvaća.",
+          "Scenarij naracije u tekstu, da su riječi vaše i da ih možete ponovno koristiti.",
+          "Timecodeove, pa kasnija izmjena ne znači počinjanje ispočetka.",
+          "Potvrdu da glazba koju koristite smije ići i na druga tržišta, ako licencu niste sami kupili."
+        ]
+      },
+      {
+        "p": "Posljednja stavka često se zaboravi. Glazba koja je bila u redu za objavu u Hrvatskoj ne mora biti licencirana za oglase u inozemstvu. To provjerite prije nego platite bilo kakvu jezičnu verziju."
+      },
+      {
+        "h2": "Koliko to košta i kada se isplati"
+      },
+      {
+        "p": "Najvažnija stvar za budžet je da prvi jezik nosi većinu posla: scenarij, odabir glasa i miks. Svaki sljedeći jezik na istom filmu trebao bi koštati znatno manje. Ako vam netko svaki jezik naplaćuje kao potpuno novi projekt, pitajte zašto."
+      },
+      {
+        "p": "Za usporedbu, u Lumenta Labsu naraciju i lokalizaciju videa radimo kao zasebnu uslugu. Jedan film na jednom jeziku iznosi 450 – 900 €, svaki dodatni jezik +150 – 300 €, a više filmova ili cijeli katalog materijala od 1.800 €. Cijene su bez PDV-a; trenutno nismo u sustavu PDV-a, pa ga na računu nema, a konačna cijena ovisi o duljini snimke. Radimo to na Narratoru, vlastitom alatu za višejezičnu naraciju koji je izgrađen za pet dana i podržava više od sto jezika. Na njemu je nastao i film na našoj naslovnici."
+      },
+      {
+        "p": "Bez obzira s kim radite, isplativost provjerite jednim pitanjem: donosi li vam strano tržište dovoljno da opravda video na njegovom jeziku? Ako da, prilagodba postojećeg materijala gotovo je uvijek jeftinija od novog snimanja. Ako niste sigurni, krenite s titlovima na jednom tržištu i pratite reakciju prije nego naručite naraciju."
+      },
+      {
+        "links": [
+          {
+            "text": "Naracija i lokalizacija videa",
+            "href": "/hr/services/video",
+            "note": "Što ulazi u uslugu, kako teče i okvirne cijene po jeziku."
+          },
+          {
+            "text": "Narrator — jedan video, više od sto jezika",
+            "href": "/hr/work/narrator",
+            "note": "Kako je nastao alat na kojem radimo naracije."
+          },
+          {
+            "text": "Kako opisati projekt prije prvog upita",
+            "href": "/hr/blog/kako-opisati-projekt-prije-upita",
+            "note": "Što napisati da dobijete korisnu ponudu, i za video."
+          },
+          {
+            "text": "Kontakt",
+            "href": "/hr/contact",
+            "note": "Pošaljite snimke i popis tržišta pa ćemo reći što je potrebno."
+          }
+        ]
+      }
+    ],
+    "seoTitle": "Video za strano tržište: titlovi, naracija ili snimanje?"
+  },
+  {
     "slug": "kad-excel-vise-nije-dovoljan",
     "services": [
       "platforms"
