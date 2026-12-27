@@ -1,5 +1,141 @@
 [
   {
+    "slug": "web-stranica-za-ai-pretrazivace",
+    "services": [
+      "websites"
+    ],
+    "lang": "hr",
+    "cover": "guide",
+    "image": {
+      "src": "/media/blog/web-stranica-za-ai-pretrazivace.jpg",
+      "unsplashId": "9l_326FISzk",
+      "credit": {
+        "name": "Luca Bravo",
+        "url": "https://unsplash.com/@lucabravo"
+      }
+    },
+    "title": "Kako pripremiti web stranicu da vas ChatGPT i AI pretraživači točno citiraju",
+    "description": "Kupci sve češće pitaju ChatGPT umjesto Googlea. Što provjeriti na svojoj stranici da vas AI asistenti mogu pročitati, razumjeti i točno citirati.",
+    "date": "2026-12-27",
+    "tags": [
+      "AI pretraživači",
+      "web stranice",
+      "SEO"
+    ],
+    "excerpt": "Kupac pita ChatGPT tko u vašem gradu radi ono što vi radite. Hoće li odgovor spomenuti vas ovisi o stvarima koje većinom možete provjeriti sami, za jedno popodne.",
+    "body": [
+      {
+        "p": "Sve više ljudi pitanje koje su nekad upisivali u Google danas postavlja ChatGPT-u, Claudeu ili Perplexityju. Umjesto deset plavih poveznica dobiju odgovor u nekoliko rečenica, ponekad s izvorom, a često bez potrebe da ikamo kliknu. Za malu tvrtku to znači da posjetitelj možda nikad ne dođe na vašu stranicu, a ipak o vama nešto sazna, točno ili netočno."
+      },
+      {
+        "p": "Dobra vijest je da priprema stranice za AI asistente nije nova znanost. Većina toga svodi se na osnove koje vrijede i za Google: da se tekst na stranici može pročitati, da jasno kaže tko ste i što radite i da odgovara na pitanja koja kupci stvarno postavljaju. Nekoliko stvari je novo, i njih ćemo proći posebno."
+      },
+      {
+        "p": "Ovaj vodič možete proći sami, bez programera, a na kraju ćete znati koje dijelove vrijedi popraviti i što pitati onoga tko vam održava stranicu."
+      },
+      {
+        "h2": "Kako AI asistent uopće vidi vašu stranicu"
+      },
+      {
+        "p": "Kad AI asistent traži odgovor na webu, njegov program dohvati vašu stranicu i čita tekst koji u njoj nađe. Ne gleda dizajn, animacije ni fotografije onako kako ih gleda čovjek. Ako je važan sadržaj zapisan samo u slici, skriven iza gumba ili se pojavljuje tek nakon što preglednik izvrši JavaScript, postoji velika šansa da ga taj program uopće ne vidi."
+      },
+      {
+        "p": "Ovo je čest problem modernih web aplikacija: posjetitelju u pregledniku sve izgleda savršeno, a tražilice i društvene mreže dobiju praznu ljusku. Ne možete računati da će svaki AI alat izvršiti JavaScript prije čitanja, pa je najsigurnije da je tekst prisutan već u samom HTML-u koji server pošalje."
+      },
+      {
+        "h2": "Provjere koje možete napraviti sami"
+      },
+      {
+        "p": "Za ove provjere ne treba vam poseban alat, samo preglednik na računalu i desetak minuta po stranici."
+      },
+      {
+        "ul": [
+          "Desnim klikom otvorite izvorni kod stranice i potražite rečenicu iz glavnog teksta. Ako je nema, ni AI je vjerojatno ne vidi.",
+          "Provjerite datoteku robots.txt na adresi vašadomena.hr/robots.txt i pogledajte blokira li slučajno botove poput GPTBota, ClaudeBota ili PerplexityBota.",
+          "Svaka stranica treba vlastiti naslov i meta opis, a ne istu rečenicu ponovljenu na svim stranicama.",
+          "Važni podaci, poput adrese, radnog vremena i cijena, trebaju biti napisani kao tekst, a ne samo na slici ili u PDF-u.",
+          "Otvorite stranicu na mobitelu i provjerite učitava li se brzo i čita li se bez zumiranja."
+        ]
+      },
+      {
+        "p": "Kod robots.txt vrijedi znati da neki pružatelji imaju odvojene botove za treniranje modela i za pretraživanje. Možete odlučiti da ne želite da se vaš sadržaj koristi za treniranje, a ipak dopustiti da vas asistent pronađe kad netko postavi pitanje. To je poslovna odluka, ne tehnička sitnica, pa je donesite svjesno umjesto da je naslijedite iz nečijeg predloška."
+      },
+      {
+        "h2": "Pišite odgovore, ne slogane"
+      },
+      {
+        "p": "AI asistent sažima i citira. Rečenicu poput „Vaš partner za izvrsnost” nema što citirati, jer ništa ne kaže. Rečenicu „Obiteljski stomatološki ured u Zadru, radimo implantate i dječju stomatologiju, subotom do 13 sati” može prenijeti doslovno."
+      },
+      {
+        "quote": "Ako odgovor na pitanje kupca ne piše na vašoj stranici, AI ga ne može ni pronaći ni točno prenijeti."
+      },
+      {
+        "ul": [
+          "Na početku naslovnice u jednoj rečenici recite tko ste, odakle ste i što radite.",
+          "Za svaku uslugu napravite zasebnu stranicu s naslovom koji koristi riječi vaših kupaca.",
+          "Dodajte odjeljak s čestim pitanjima i odgovorite izravno, u prvoj rečenici odgovora.",
+          "Ako možete, objavite okvirne cijene ili barem raspone, jer je to jedno od najčešćih pitanja.",
+          "Navedite područje na kojem radite, imenima mjesta i županija."
+        ]
+      },
+      {
+        "p": "Isto vrijedi za webshopove. Opisi proizvoda prepisani od dobavljača postoje na desecima drugih stranica, pa ni tražilica ni AI asistent nemaju razloga baš vas izdvojiti kao izvor. Vlastiti tekst, napisan onako kako kupci pitaju, daje im razlog."
+      },
+      {
+        "h2": "llms.txt i tekstualne verzije stranica"
+      },
+      {
+        "p": "Jedan noviji korak je datoteka llms.txt. Riječ je o prijedlogu da se u korijen stranice stavi kratak sažetak u običnom tekstu: tko ste, što nudite i poveznice na najvažnije stranice. Uz to se svaka stranica može ponuditi i u čistoj tekstualnoj verziji, u formatu Markdown, bez izbornika, skripti i dizajna."
+      },
+      {
+        "p": "Budite realni oko očekivanja. llms.txt nije službeni standard i ne koristi ga svaki AI alat. Ipak, izrada traje kratko, ne šteti ničemu i AI alatu daje točan, sažet opis vašeg posla umjesto da ga sastavlja iz komadića. Ako vam netko radi novu stranicu, pitajte uključuje li to u ponudi."
+      },
+      {
+        "h2": "Što ne pomaže, a često se prodaje"
+      },
+      {
+        "ul": [
+          "Skriveni tekst i nizovi ključnih riječi koje posjetitelj ne vidi.",
+          "Stotine općenitih članaka napisanih samo da stranica bude veća.",
+          "Ista stranica kopirana za svaki grad uz promjenu samo jedne riječi.",
+          "Obećanja da ćete se sigurno pojaviti u odgovorima ChatGPT-a. To nitko ne može jamčiti."
+        ]
+      },
+      {
+        "p": "Kako AI asistenti biraju izvore nije javno opisano do kraja i mijenja se. Ono što se ne mijenja jest da jasan, točan i čitljiv sadržaj ima bolje izglede od nejasnog."
+      },
+      {
+        "h2": "Kako pratiti što AI govori o vama"
+      },
+      {
+        "p": "Najjednostavnija provjera je postaviti asistentu pitanja koja bi postavio vaš kupac: tko u vašem mjestu radi vašu uslugu, koliko ona otprilike košta, koje je radno vrijeme. Zapišite odgovore i izvore koje navodi. Ako su podaci zastarjeli, najčešće je kriva neka stara stranica ili profil na koji ste zaboravili, pa ih ažurirajte. Ponovite provjeru svakih nekoliko mjeseci i nakon svake veće promjene na stranici."
+      },
+      {
+        "p": "Ako stranicu radite iznova, ovo je dobar trenutak da sve navedeno uđe u ponudu od početka. U Lumenta Labsu stranice i webshopove tehnički pripremamo za Google i AI pretraživače, uključujući llms.txt i Markdown verziju svake stranice, a naša stranica radi na isti način. Landing stranica kreće od 900 €, a poslovna stranica od pet do deset stranica stoji 1.800 – 4.000 €."
+      },
+      {
+        "links": [
+          {
+            "text": "Izrada web stranica i webshopova",
+            "href": "/hr/services/izrada-web-stranica",
+            "note": "Što ulazi u cijenu, uključujući pripremu za AI pretraživače"
+          },
+          {
+            "text": "Bezmaske: kako modernu web aplikaciju natjerati da se pojavi na Googleu",
+            "href": "/hr/work/bezmaske",
+            "note": "Primjer stranice koju su tražilice vidjele kao praznu ljusku i kako je to riješeno"
+          },
+          {
+            "text": "Kako usporediti dvije ponude za izradu web stranice",
+            "href": "/hr/blog/kako-usporediti-ponude-za-izradu-web-stranice",
+            "note": "Što pitati izvođača prije nego potpišete"
+          }
+        ]
+      }
+    ],
+    "seoTitle": "Web stranica za ChatGPT i AI pretraživače: praktični vodič"
+  },
+  {
     "slug": "video-za-strano-trziste-titlovi-naracija",
     "services": [
       "ai"
