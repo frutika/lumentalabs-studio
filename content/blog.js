@@ -35,6 +35,7 @@
 // the rest of this file: no CMS, no image pipeline, ships in the static build.
 
 import autoPosts from './blog-auto.json';
+import accountantGuide from './accountant-guide';
 
 const posts = [
   {
@@ -1131,4 +1132,4 @@ listRule:   null  // deny — this is the default, not "no restriction"`,
   },
 ];
 
-export default [...autoPosts, ...posts];
+export default [...autoPosts, ...posts, accountantGuide];

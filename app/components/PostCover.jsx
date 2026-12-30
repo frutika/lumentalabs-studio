@@ -8,7 +8,7 @@ export default function PostCover({ post, className = '', sizes, priority = fals
   if (!post.image?.src) return <BlogCover variant={post.cover} title={post.title} className={className} />;
   return (
     <div className={`cover-photo ${className}`}>
-      <Image src={post.image.src} alt="" fill sizes={sizes} priority={priority} />
+      <Image src={post.image.src} alt={post.image.alt || ''} fill sizes={sizes} preload={priority} unoptimized={Boolean(post.image.alt)} />
     </div>
   );
 }
