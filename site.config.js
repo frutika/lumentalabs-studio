@@ -1,3 +1,5 @@
+import { businessApp, businessName, businessPath, businessSlug } from './content/lumenta-business';
+
 // Facts about the business and the brand. All prose lives in content/<lang>.js
 // so there is exactly one place to translate and one place to edit copy.
 export const site = {
@@ -37,7 +39,7 @@ export const site = {
   social: {
     linkedin: 'https://www.linkedin.com/in/bezmaske/',
     github: 'https://github.com/frutika/lumentalabs-studio',
-    // The DocuFlow AI WhatsApp channel. Its posts are in Croatian.
+    // The Lumenta Business WhatsApp channel. Its posts are in Croatian.
     docuflowWhatsapp: 'https://whatsapp.com/channel/0029VbDk22b2Jl8Efori7I1d',
     // Google Business Profile. The cid form is stable; the maps.app.goo.gl share link is not.
     googleBusiness: 'https://www.google.com/maps?cid=14057719053920724113',
@@ -53,7 +55,7 @@ export const site = {
     { slug: 'lumenta-ai', name: 'Lumenta AI', href: 'https://lumenta.shop', shot: 'lumenta-ai' },
     { slug: 'the-dog-habit', name: 'The Dog Habit', href: 'https://thedoghabit.com', shot: 'the-dog-habit' },
     { slug: 'unmaskedwords', name: 'UnmaskedWords', href: 'https://unmaskedwords.com', shot: 'unmaskedwords' },
-    { slug: 'docuflow-ai', name: 'DocuFlow AI', href: 'https://app.lumentalabs.studio', shot: 'docuflow-ai' },
+    { slug: businessSlug, name: businessName, href: businessApp },
     // Internal studio tool, nothing public to open — so no href, and the detail
     // page renders without the "Open" button.
     { slug: 'narrator', name: 'Narrator', shot: 'narrator' },
@@ -77,10 +79,10 @@ export const site = {
  */
 export const contentUpdated = {
   // The Croatian home and services pages now use the terms buyers search for.
-  '/': '2026-11-13',
+  '/': '2026-12-29',
   '/services': '2026-11-11',
   '/services/video': '2026-09-26',
-  '/work': '2026-10-03',
+  '/work': '2026-12-29',
   '/contact': '2026-09-26',
   '/about': '2026-11-08',
   // How client data is handled. Describes the server as configured on this day.
@@ -108,7 +110,7 @@ export const contentUpdated = {
   '/work/lumenta-ai': '2026-10-03',
   '/work/the-dog-habit': '2026-08-09',
   '/work/unmaskedwords': '2026-08-09',
-  '/work/docuflow-ai': '2026-11-11',
+  [businessPath]: '2026-12-29',
   '/work/narrator': '2026-10-03',
 
   // The guides. Their content is a transcription of the PDFs, which carry

@@ -36,7 +36,7 @@ const de = {
     work: {
       title: 'Produkte, die wir gebaut haben',
       description:
-        'Fünf Live-Produkte, die wir gebaut haben und betreuen — Bezmaske, Lumenta AI, The Dog Habit, UnmaskedWords und DocuFlow AI — dazu Narrator, unser Tool für mehrsprachige Video-Sprecherstimmen.',
+        'Fünf Live-Produkte, die wir gebaut haben und betreuen — Bezmaske, Lumenta AI, The Dog Habit, UnmaskedWords und Lumenta Business — dazu Narrator, unser Tool für mehrsprachige Video-Sprecherstimmen.',
     },
     contact: {
       title: 'Kontakt',
@@ -65,7 +65,7 @@ const de = {
     security: 'Sicherheit und Daten',
     privacy: 'Datenschutz',
     guides: 'Kostenlose Leitfäden (HR)',
-    docuflowChannel: 'DocuFlow auf WhatsApp (HR)',
+    docuflowChannel: 'Lumenta Business auf WhatsApp (HR)',
     status: 'Alle Systeme normal',
     weight: 'Diese Seite: {kb} KB · geladen in {s} s',
   },
@@ -162,7 +162,7 @@ const de = {
         },
         {
           q: 'Womit belegen Sie, dass Ihr Angebot funktioniert?',
-          a: 'Mit unseren eigenen Produkten. Wir betreiben zwölf eigene Produkte in Produktion, darunter Bezmaske, Lumenta AI, The Dog Habit, UnmaskedWords und DocuFlow AI. Alles, was wir Kunden anbieten, haben wir zuerst dort gebaut, und die Live-Produkte können Sie sofort öffnen.',
+          a: 'Mit unseren eigenen Produkten. Wir betreiben zwölf eigene Produkte in Produktion, darunter Bezmaske, Lumenta AI, The Dog Habit, UnmaskedWords und Lumenta Business. Alles, was wir Kunden anbieten, haben wir zuerst dort gebaut, und die Live-Produkte können Sie sofort öffnen.',
         },
         {
           q: 'Was ist der Unterschied zwischen Automatisierung, Integration und einer KI-Lösung?',
@@ -176,7 +176,7 @@ const de = {
     },
     // Redesign (2026-10). Alles darunter ist der Rahmen um den Text oben:
     // Ankündigung im Hero, Labels und die illustrativen Mini-Oberflächen.
-    announce: { tag: 'NEU', text: 'DocuFlow AI ist live — Fiskalisierung 2.0, erledigt' },
+    announce: 'Lumenta Business — KI für Dokumente und eingehende E-Rechnungen',
     wallLabel: 'Die Lücke',
     quoteLabel: 'Praktische KI',
 
@@ -195,7 +195,7 @@ const de = {
         narrator: 'Stimme · Untertitel · i18n',
         'lumenta-ai': 'E-Commerce-Copywriting',
         'the-dog-habit': 'Selbstpublikation · YouTube',
-        'docuflow-ai': 'E-Rechnungen · Fiskalisierung 2.0',
+        'docuflow-ai': 'KI für Dokumente · E-Rechnungseingang',
       },
     },
 
@@ -271,32 +271,31 @@ const de = {
       lede: 'Alles, was wir Kunden anbieten, haben wir zuerst an eigenen Projekten gebaut und erprobt — dieselbe Architektur, dieselben Pipelines, dieselben Standards.',
     },
     agent: {
-      label: 'Beispiel: Ein KI-Agent macht aus einer eingehenden E-Rechnung einen Handlungsvorschlag',
-      project: 'docuflow-ai',
-      view: 'Agent-Lauf',
-      example: 'Beispieldaten',
-      running: 'läuft',
-      context: 'Fiskalisierung 2.0',
+      label: 'Beispiel für die Verarbeitung einer PDF-Rechnung mit vorgeschlagener Zahlungserinnerung',
+      project: 'Lumenta Business',
+      view: 'Dokumentverarbeitung',
+      example: 'Beispielablauf',
+      running: 'Simulation',
+      context: 'PDF-Rechnung',
       inputLabel: 'Eingang',
       agentLabel: 'Agent',
       outputLabel: 'Vorgeschlagene Aktion',
-      file: 'e-rechnung.pdf',
+      file: 'beispielrechnung.pdf',
       steps: [
-        ['E-Rechnung aus dem Posteingang erhalten', '0,3 s'],
-        ['PDF gelesen — 2 Seiten', '1,9 s'],
-        ['Lieferant, OIB, Positionen und MwSt. extrahiert', '1,2 s'],
-        ['Summen und Duplikate geprüft', '0,4 s'],
+        'PDF-Rechnung hinzugefügt',
+        'KI hat das Dokument gelesen',
+        'Betrag und Datum ausgelesen',
+        'Angaben zur Prüfung bereit',
       ],
       current: 'Schlägt eine Aktion vor…',
-      liveTag: 'live',
       next: 'Wartet auf eine Freigabe',
       action: {
-        title: 'Als Ausgabe buchen',
-        fields: [['Lieferant', 'Primjer d.o.o.'], ['Betrag', '1.240,00 €'], ['MwSt.', '25 %'], ['Kategorie', 'Büroausstattung']],
+        title: 'Zahlungserinnerung einrichten',
+        fields: [['Lieferant', 'Primjer d.o.o.'], ['Betrag', '1.240,00 €'], ['Fällig am', '15.01.2027']],
         approve: 'Freigeben',
         review: 'Prüfen',
       },
-      note: 'Ein Klick vom Dokument zur gebuchten Ausgabe. Der Agent liest, die Entscheidung bleibt beim Menschen.',
+      note: 'Prüfen Sie die Rechnungsdaten und geben Sie die Erinnerung bei Bedarf frei.',
     },
     tileSample: ['Ein langsames Ritual im Glas. ', 'Achtzehn Stunden kalt gezogen'],
     proof: {
@@ -304,7 +303,7 @@ const de = {
       source: 'Quelle',
       items: [
         { value: '12.000', text: 'Produktbeschreibungen in neun Tagen, durch Lumenta AI', slug: 'lumenta-ai' },
-        { value: '0', text: 'KI-Aufrufe für eine eingehende E-Rechnung in DocuFlow', slug: 'docuflow-ai' },
+        { value: '0', text: 'KI-Aufrufe pro unterstützter E-Rechnung, die vom Dienstleister abgerufen wird', slug: 'docuflow-ai' },
         { value: '5 Tage', text: 'von der Idee bis Narrator, unserem Tool für mehrsprachige Vertonung', slug: 'narrator' },
         { value: '100+', text: 'Sprachen, die Narrator vertonen kann, ohne neues Tool pro Sprache', slug: 'narrator' },
       ],
@@ -315,7 +314,7 @@ const de = {
       paragraphs: [
         'Hinter Lumenta Labs stehe ich, Denis Šehić. Seit zwölf Jahren baue ich digitale Produkte, die letzten sechs davon spezialisiert auf KI und Automatisierung.',
         'Sie sprechen direkt mit mir. Derselbe Mensch, der Ihr Angebot schreibt, schreibt auch den Code und bringt ihn in Produktion. Kein Account Manager dazwischen, keine Subunternehmer im Ausland.',
-        'In Produktion halte ich zwölf eigene Produkte. Acht davon bilden die Plattform Lumenta AI, die übrigen stehen für sich, etwa DocuFlow, The Dog Habit, UnmaskedWords und BezMaske. Alles, was ich Kunden anbiete, ist zuerst durch sie hindurchgegangen. Ich verkaufe nichts, was ich nicht selbst am Laufen gehalten habe.',
+        'In Produktion halte ich zwölf eigene Produkte. Acht davon bilden die Plattform Lumenta AI, die übrigen stehen für sich, etwa Lumenta Business, The Dog Habit, UnmaskedWords und BezMaske. Alles, was ich Kunden anbiete, ist zuerst durch sie hindurchgegangen. Ich verkaufe nichts, was ich nicht selbst am Laufen gehalten habe.',
       ],
       cta: 'Sehen Sie, was wir gebaut haben →',
       stats: [
@@ -401,7 +400,7 @@ const de = {
         title: 'Arbeit, die Lesen und Schreiben verlangt — in einem Umfang, den niemand schafft',
         paragraphs: [
           'Tausende Artikel ohne Beschreibung, ein Video, das nur eine Sprache spricht, PDFs, die jemand von Hand abtippt. Das sind die Aufgaben, bei denen KI wirklich Zeit spart, weil die Arbeit aus Text und Sprache besteht.',
-          'Jede dieser Lösungen läuft zuerst auf unseren eigenen Produkten: Lumenta AI schreibt Beschreibungen, Narrator vertont Videos, DocuFlow liest Rechnungen. Die Freigabe vor der Veröffentlichung bleibt immer bei Ihnen.',
+          'Jede dieser Lösungen läuft zuerst auf unseren eigenen Produkten: Lumenta AI schreibt Beschreibungen, Narrator vertont Videos, Lumenta Business liest Rechnungen. Die Freigabe vor der Veröffentlichung bleibt immer bei Ihnen.',
         ],
         gets: [
           'Produktbeschreibungen für den ganzen Katalog, in Ihrem Ton und in der Sprache des Marktes',
@@ -665,7 +664,7 @@ const de = {
       intro: [
         'Eine Bestellung kommt im Shop an, jemand überträgt sie in die Buchhaltung und passt danach den Lagerbestand von Hand an. Jedes abgetippte Feld ist eine Fehlerquelle und eine Stunde, die nirgends auftaucht.',
         'Wir verbinden die Systeme, die Sie schon nutzen, sodass Daten einmal eingegeben werden und die anderen sie übernehmen — in eine Richtung oder in beide, mit einem Protokoll jedes Austauschs, damit klar ist, wo etwas hängen blieb.',
-        'Auf unserem eigenen Produkt machen wir das jeden Tag: DocuFlow AI empfängt E-Rechnungen automatisch über einen zertifizierten Vermittler, als strukturierte Daten, ohne dass jemand etwas abtippt.',
+        'Auf unserem eigenen Produkt machen wir das jeden Tag: Lumenta Business ruft unterstützte eingehende E-Rechnungen automatisch ab über einen unterstützten Dienstleister, als strukturierte Daten, ohne dass jemand etwas abtippt.',
       ],
       pricing: {
         q: 'Was kostet eine Systemintegration?',
@@ -1195,7 +1194,7 @@ const de = {
       short: 'KI dort, wo Lesen und Schreiben die Arbeit ist: Beschreibungen für den ganzen Katalog, Vertonung in jeder Sprache, Dokumente, die sich selbst verarbeiten.',
       body: [
         'Tausende Artikel ohne Beschreibung, ein Video, das nur eine Sprache spricht, PDFs, die jemand von Hand abtippt. Das sind die Aufgaben, bei denen KI wirklich Zeit spart, weil die Arbeit aus Text und Sprache besteht.',
-        'Jede dieser Lösungen läuft zuerst auf unseren eigenen Produkten: Lumenta AI schreibt Beschreibungen, Narrator vertont Videos, DocuFlow liest Rechnungen.',
+        'Jede dieser Lösungen läuft zuerst auf unseren eigenen Produkten: Lumenta AI schreibt Beschreibungen, Narrator vertont Videos, Lumenta Business liest Rechnungen.',
         'Die Freigabe vor der Veröffentlichung bleibt immer bei Ihnen.',
       ],
       // Packages with their own pages and prices; this card is their umbrella.
@@ -1290,25 +1289,10 @@ const de = {
     },
     {
       slug: 'docuflow-ai',
-      kind: 'Live-Produkt',
-      short:
-        'Eingangsbelege für kleine Unternehmen in Zeiten der kroatischen Fiskalisierung 2.0 — E-Rechnungen kommen von selbst, PDFs, Scans und Fotos liest die KI und macht daraus mit einer Freigabe eine Aktion.',
-      problem:
-        'Die kroatische Fiskalisierung 2.0 haben wir verfolgt, als noch niemand genau wusste, wie sie funktionieren würde und warum sie eingeführt wird. Beim genaueren Hinsehen fiel uns auf, was in den Ankündigungen fehlte: Die Pflicht zur E-Rechnung bedeutet nicht das Ende des Papiers. Ein kleines Unternehmen erhält weiterhin PDFs, fotografierte Belege, Scans und Barquittungen — nur jetzt zusätzlich zu E-Rechnungen. Zwei Welten, und kein Tool für beide.',
-      built: [
-        'E-Rechnungen kommen automatisch über einen zertifizierten Zugangsdienst (ePoslovanje oder doku.hr). Die Daten sind bereits strukturiert, daher fällt dafür keine KI-Verarbeitung an.',
-        'Alles andere — PDF, Scan, Foto — liest die KI (Claude) und extrahiert Beträge, Fälligkeiten, IBAN und Steuernummer als strukturierte, prüfbare Daten.',
-        'Eine Action Engine, die den nächsten Schritt vorschlägt — eine Zahlungserinnerung, eine Buchhaltungsaufgabe — und ihn erst verschickt, wenn ein Mensch zustimmt, mit echtem E-Mail-Versand hinter jeder freigegebenen Erinnerung',
-        'KI-Kostenerfassung pro Aufruf von Anfang an eingebaut, damit das Produkt seine eigene Marge kennt, bevor der erste Kunde es tut',
-        'Ein Sicherheits-Audit, das die meisten Teams ganz auslassen: jede Datenbankfunktion mit erhöhten Rechten geprüft, Berechtigungen geschlossen, von denen niemand mehr wusste, dass sie offen standen',
-      ],
-      result: [
-        'Eine echte E-Rechnung wurde über die Testumgebung des Zugangsdienstes gesendet, abgerufen und in der App angezeigt — ohne einen einzigen KI-Aufruf. „E-Rechnungen ohne KI-Verarbeitungskosten“ ist gemessen, nicht angenommen.',
-        'Die KI-Extraktion wurde an echten fotografierten und gescannten kroatischen Belegen und Zahlscheinen gemessen. Unsichere Ziffern in IBAN und Steuernummer werden über Prüfsummen (mod-97, mod 11-10) entschieden, nicht geraten.',
-        'In Produktion, das ganze Produkt auf Kroatisch',
-      ],
-      lesson:
-        'Der KI-Aufruf, der ein Dokument liest, ist die leichte Hälfte. Vertrauen verdient man mit allem drumherum — dem Prüfschritt, der nie übersprungen wird, den Kosten, die sich belegen lassen, dem Zugriff, der nachweislich abgeschlossen ist. Und mit einer klaren Grenze: DocuFlow fiskalisiert den Rechnungseingang bewusst nicht, denn das ist die gesetzliche Rolle des Zugangsdienstes. Es führt den Nutzer zu diesem Schritt, statt so zu tun, als würde es ihn übernehmen.',
+      kind: 'SaaS',
+      title: 'Lumenta Business | KI für Dokumente und E-Rechnungen',
+      description: 'Organisieren Sie Rechnungen, E-Rechnungen und Geschäftsunterlagen mit KI. Lumenta Business für Selbstständige und kleine Betriebe. Kostenlos starten.',
+      short: 'KI-gestützte Rechnungserfassung und eingehende E-Rechnungen für Selbstständige und kleine Betriebe.',
     },
     {
       slug: 'narrator',

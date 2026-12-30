@@ -45,7 +45,7 @@ const hr = {
     work: {
       title: 'Proizvodi koje smo izgradili',
       description:
-        'Pet živih proizvoda koje smo izgradili i održavamo — Bezmaske, Lumenta AI, The Dog Habit, UnmaskedWords i DocuFlow AI — i Narrator, naš alat za višejezičnu naraciju videa.',
+        'Pet živih proizvoda koje smo izgradili i održavamo — Bezmaske, Lumenta AI, The Dog Habit, UnmaskedWords i Lumenta Business — i Narrator, naš alat za višejezičnu naraciju videa.',
     },
     contact: {
       title: 'Kontakt',
@@ -80,7 +80,7 @@ const hr = {
     security: 'Sigurnost i podaci',
     privacy: 'Privatnost',
     guides: 'Besplatni vodiči',
-    docuflowChannel: 'DocuFlow na WhatsAppu',
+    docuflowChannel: 'Lumenta Business na WhatsAppu',
     status: 'Svi sustavi rade normalno',
     weight: 'Ova stranica: {kb} KB · učitana za {s} s',
   },
@@ -192,7 +192,7 @@ const hr = {
         },
         {
           q: 'Čime dokazujete da ono što nudite radi?',
-          a: 'Vlastitim proizvodima. U produkciji držimo dvanaest vlastitih proizvoda, među njima Bezmaske, Lumenta AI, The Dog Habit, UnmaskedWords i DocuFlow AI. Sve što nudimo klijentima prvo smo izgradili na njima, a žive proizvode možete otvoriti odmah.',
+          a: 'Vlastitim proizvodima. U produkciji držimo dvanaest vlastitih proizvoda, među njima Bezmaske, Lumenta AI, The Dog Habit, UnmaskedWords i Lumenta Business. Sve što nudimo klijentima prvo smo izgradili na njima, a žive proizvode možete otvoriti odmah.',
         },
         {
           q: 'Koja je razlika između automatizacije, integracije i AI rješenja?',
@@ -206,7 +206,7 @@ const hr = {
     },
     // Redizajn (2026-10). Sve ispod je okvir oko teksta iznad: najava u
     // heroju, labele i ilustrativna mini-sučelja.
-    announce: { tag: 'NOVO', text: 'DocuFlow AI je u produkciji — Fiskalizacija 2.0, riješeno' },
+    announce: 'Lumenta Business — AI obrada dokumenata i ulazni eRačuni',
     wallLabel: 'Jaz',
     quoteLabel: 'Praktični AI',
 
@@ -225,7 +225,7 @@ const hr = {
         narrator: 'glas · titlovi · i18n',
         'lumenta-ai': 'copywriting za e-trgovinu',
         'the-dog-habit': 'samoobjavljivanje · YouTube',
-        'docuflow-ai': 'eRačuni · Fiskalizacija 2.0',
+        'docuflow-ai': 'AI za dokumente · ulazni eRačuni',
       },
     },
 
@@ -301,32 +301,31 @@ const hr = {
       lede: 'Sve što nudimo klijentima prvo smo izgradili i dokazali na vlastitim projektima — ista arhitektura, isti procesi, isti standardi.',
     },
     agent: {
-      label: 'Primjer: AI agent pretvara pristigli e-račun u jednu predloženu radnju',
-      project: 'docuflow-ai',
-      view: 'izvođenje agenta',
-      example: 'primjer podataka',
-      running: 'radi',
-      context: 'Fiskalizacija 2.0',
+      label: 'Primjer obrade PDF računa i prijedloga podsjetnika za plaćanje',
+      project: 'Lumenta Business',
+      view: 'obrada dokumenta',
+      example: 'primjer obrade',
+      running: 'simulacija',
+      context: 'PDF račun',
       inputLabel: 'Ulaz',
       agentLabel: 'Agent',
       outputLabel: 'Predložena radnja',
-      file: 'e-račun.pdf',
+      file: 'ogledni-racun.pdf',
       steps: [
-        ['E-račun zaprimljen iz inboxa', '0,3 s'],
-        ['PDF pročitan — 2 stranice', '1,9 s'],
-        ['Izvučeni dobavljač, OIB, stavke i PDV', '1,2 s'],
-        ['Provjereni iznosi i duplikati', '0,4 s'],
+        'PDF račun dodan',
+        'AI pročitao dokument',
+        'Izdvojeni iznos i datum',
+        'Podaci spremni za pregled',
       ],
       current: 'Predlaže radnju…',
-      liveTag: 'uživo',
       next: 'Čeka jedno odobrenje',
       action: {
-        title: 'Proknjiži kao trošak',
-        fields: [['Dobavljač', 'Primjer d.o.o.'], ['Iznos', '1.240,00 €'], ['PDV', '25 %'], ['Kategorija', 'Uredska oprema']],
+        title: 'Postavi podsjetnik za plaćanje',
+        fields: [['Dobavljač', 'Primjer d.o.o.'], ['Iznos', '1.240,00 €'], ['Dospijeće', '15.01.2027.']],
         approve: 'Odobri',
         review: 'Pregledaj',
       },
-      note: 'Jedan klik od dokumenta do proknjiženog troška. Agent čita, odluka ostaje čovjeku.',
+      note: 'Pregledajte podatke iz računa i odobrite podsjetnik ako vam treba.',
     },
     tileSample: ['Ritual sporog uživanja u čaši. ', 'Hladno namakan osamnaest sati'],
     proof: {
@@ -334,7 +333,7 @@ const hr = {
       source: 'Izvor',
       items: [
         { value: '12.000', text: 'opisa proizvoda u devet dana, kroz Lumenta AI', slug: 'lumenta-ai' },
-        { value: '0', text: 'AI poziva potrošenih na pristigli e-račun u DocuFlowu', slug: 'docuflow-ai' },
+        { value: '0', text: 'AI poziva za podržani ulazni eRačun preuzet od posrednika', slug: 'docuflow-ai' },
         { value: '5 dana', text: 'od ideje do Narratora, našeg alata za višejezičnu naraciju', slug: 'narrator' },
         { value: '100+', text: 'jezika za koje Narrator radi naraciju, bez novog alata za svaki', slug: 'narrator' },
       ],
@@ -345,7 +344,7 @@ const hr = {
       paragraphs: [
         'Iza Lumenta Labsa stojim ja, Denis Šehić. Dvanaest godina gradim digitalne proizvode, zadnjih šest specijalizirano za AI i automatizaciju.',
         'Razgovarate izravno sa mnom. Isti čovjek koji vam piše ponudu piše i kod i diže ga u produkciju. Nema account managera koji prenosi poruke ni podizvođača u trećoj zemlji.',
-        'U produkciji držim dvanaest vlastitih proizvoda. Osam ih čini platformu Lumenta AI, a ostali su samostalni, poput DocuFlowa, The Dog Habita, UnmaskedWordsa i BezMaske. Sve što nudim klijentima prvo je prošlo kroz njih. Ne prodajem ništa što nisam sam držao u zraku.',
+        'U produkciji držim dvanaest vlastitih proizvoda. Osam ih čini platformu Lumenta AI, a ostali su samostalni, kao što su Lumenta Business, The Dog Habit, UnmaskedWords i BezMaske. Sve što nudim klijentima prvo je prošlo kroz njih. Ne prodajem ništa što nisam sam držao u zraku.',
       ],
       cta: 'Pogledajte što smo izgradili →',
       stats: [
@@ -504,7 +503,7 @@ const hr = {
         title: 'Posao koji traži čitanje i pisanje, u opsegu koji nitko ne stigne',
         paragraphs: [
           'Tisuće artikala bez opisa, video koji govori samo jednim jezikom, PDF-ovi koje netko ručno prepisuje. To su poslovi u kojima AI stvarno štedi vrijeme, jer je posao tekst i jezik.',
-          'Svako od tih rješenja prvo radi na našim proizvodima: Lumenta AI piše opise, Narrator radi naraciju videa, DocuFlow čita račune. Odobrenje prije objave uvijek ostaje kod vas.',
+          'Svako od tih rješenja prvo radi na našim proizvodima: Lumenta AI piše opise, Narrator radi naraciju videa, Lumenta Business čita račune. Odobrenje prije objave uvijek ostaje kod vas.',
         ],
         gets: [
           'Opise proizvoda za cijeli katalog, u vašem tonu i na jeziku tržišta',
@@ -776,7 +775,7 @@ const hr = {
       intro: [
         'Narudžba stigne u webshop, netko je prepiše u knjigovodstvo, pa ručno ažurira zalihe. Svaki prepisani podatak mjesto je za grešku i sat koji se nigdje ne vidi.',
         'Povezujemo sustave koje već koristite tako da podatak upišete jednom, a ostali ga preuzmu sami — u jednom smjeru ili u oba, sa zapisom svake razmjene, pa se zna gdje je nešto zapelo.',
-        'Na vlastitom proizvodu to radimo svaki dan: DocuFlow AI eRačune preuzima automatski preko certificiranog informacijskog posrednika, kao strukturirane podatke, bez ičijeg ručnog unosa.',
+        'Lumenta Business automatski preuzima podržane ulazne eRačune od povezanog informacijskog posrednika. Podaci su već strukturirani pa ih nitko ne mora prepisivati.',
       ],
       pricing: {
         q: 'Koliko košta integracija sustava?',
@@ -1310,7 +1309,7 @@ const hr = {
       short: 'AI tamo gdje je posao čitanje i pisanje: opisi za cijeli katalog, naracija videa na svakom jeziku, dokumenti koji se sami obrade.',
       body: [
         'Tisuće artikala bez opisa, video koji govori samo jednim jezikom, PDF-ovi koje netko ručno prepisuje. To su poslovi u kojima AI stvarno štedi vrijeme, jer je posao tekst i jezik.',
-        'Svako od tih rješenja prvo radi na našim proizvodima: Lumenta AI piše opise, Narrator radi naraciju videa, DocuFlow čita račune.',
+        'Svako od tih rješenja prvo radi na našim proizvodima: Lumenta AI piše opise, Narrator radi naraciju videa, Lumenta Business čita račune.',
         'Odobrenje prije objave uvijek ostaje kod vas.',
       ],
       // Packages with their own pages and prices; this card is their umbrella.
@@ -1407,26 +1406,10 @@ const hr = {
     },
     {
       slug: 'docuflow-ai',
-      kind: 'Živi proizvod',
-      title: 'DocuFlow — AI obrada računa i eRačuni za male tvrtke',
-      short:
-        'AI obrada računa za male tvrtke u doba Fiskalizacije 2.0: eRačuni stižu sami, a PDF-ove, skenove i fotografije čita AI i pretvara u akciju jednim odobrenjem.',
-      problem:
-        'Fiskalizaciju 2.0 počeli smo pratiti dok još nitko nije točno znao kako će raditi ni zašto se uvodi. Kad smo zakopali dublje, uočili smo ono što se u najavama nije spominjalo: obavezan eRačun ne znači kraj papira. Mala tvrtka i dalje dobiva PDF-ove, fotografirane račune, skenove i gotovinske potvrde — samo sada uz eRačune. Dva svijeta, a nijedan alat za oba.',
-      built: [
-        'eRačuni stižu automatski preko certificiranog informacijskog posrednika (ePoslovanje ili doku.hr). Podaci su već strukturirani, pa se na njih ne troši AI obrada.',
-        'Sve ostalo — PDF, sken, fotografiju — čita AI (Claude) i izvlači iznose, rokove, IBAN i OIB u strukturirane, provjerljive podatke.',
-        'Action Engine koji predlaže sljedeći korak — podsjetnik za plaćanje, knjigovodstveni zadatak — i šalje ga tek kad ga osoba odobri, uz pravi email iza svakog odobrenog podsjetnika',
-        'Praćenje AI troška po pozivu ugrađeno od prvog dana, pa proizvod zna svoju maržu prije nego je sazna prvi kupac',
-        'Sigurnosni prolaz koji većina timova preskoči: audit svake funkcije u bazi koja se izvršava s povišenim ovlastima, zatvaranje dozvola za koje nitko nije pamtio da su otvorene',
-      ],
-      result: [
-        'Pravi eRačun poslan je kroz testno okruženje posrednika, preuzet i prikazan u aplikaciji — bez ijednog AI poziva. „eRačuni bez troška AI obrade“ izmjereno je, a ne pretpostavljeno.',
-        'AI ekstrakcija mjerena je na stvarnim fotografiranim i skeniranim hrvatskim računima i uplatnicama. Sporne znamenke IBAN-a i OIB-a rješavaju se kontrolnim sumama (mod-97, mod 11-10), a ne nagađanjem.',
-        'U produkciji, cijeli proizvod na hrvatskom',
-      ],
-      lesson:
-        'AI poziv koji pročita dokument lakša je polovica. Povjerenje se zarađuje svime oko njega — korakom provjere koji se ne preskače, troškom koji se može objasniti, pristupom za koji se može dokazati da je zaključan. I jasnom granicom: DocuFlow svjesno ne fiskalizira primitak, jer je to zakonska uloga posrednika. Korisnika kroz taj korak upućuje, umjesto da glumi da ga preuzima.',
+      kind: 'SaaS',
+      title: 'Lumenta Business | AI obrada dokumenata i eRačuni',
+      description: 'Organizirajte račune, eRačune i poslovne dokumente uz pomoć AI-ja. Lumenta Business za obrtnike i male tvrtke. Započnite besplatno.',
+      short: 'AI obrada računa i pregled ulaznih eRačuna za obrtnike i male tvrtke.',
     },
     {
       slug: 'narrator',

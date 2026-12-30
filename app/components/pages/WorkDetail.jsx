@@ -1,14 +1,17 @@
 import Link from 'next/link';
 import JsonLd from '../JsonLd';
 import ClosingCta from '../ClosingCta';
+import LumentaBusiness from './LumentaBusiness';
 import TileArt from '../home/TileArt';
 import { PageTitle } from '../text';
 import { getDict, localePath, workFor } from '../../../content';
 import { breadcrumbSchema } from '../../../content/schema';
+import { businessSlug } from '../../../content/lumenta-business';
 
 export default function WorkDetail({ lang, slug }) {
   const d = getDict(lang);
   const item = workFor(lang, slug);
+  if (slug === businessSlug) return <LumentaBusiness lang={lang} item={item} />;
   const p = (path) => localePath(lang, path);
 
   return (
