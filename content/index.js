@@ -79,8 +79,10 @@ export function workFor(lang, slug) {
  * Every post, newest first, regardless of language. For the sitemap, which
  * lists each post once at the URL its own language puts it at.
  */
-export function allPosts() {
-  return [...blogPosts].sort((a, b) => (a.date < b.date ? 1 : -1));
+export function allPosts({ includeDrafts = false } = {}) {
+  return blogPosts
+    .filter((post) => post.date || includeDrafts)
+    .sort((a, b) => ((a.date || '') < (b.date || '') ? 1 : -1));
 }
 
 /**
@@ -98,8 +100,8 @@ export function blogLocales() {
   return LOCALES.filter((l) => postsFor(l).length);
 }
 
-export function postFor(slug) {
-  return blogPosts.find((post) => post.slug === slug);
+export function postFor(slug, { includeDrafts = false } = {}) {
+  return blogPosts.find((post) => post.slug === slug && (post.date || includeDrafts));
 }
 
 /** The language a post is published in — its own, or English if it says none. */

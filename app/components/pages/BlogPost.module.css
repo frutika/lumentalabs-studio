@@ -1,0 +1,146 @@
+.guide {
+  margin-inline: auto;
+}
+
+.guide h2[id] {
+  scroll-margin-top: 6rem;
+}
+
+.contents {
+  border-block: 1px solid var(--line);
+  margin: 2rem 0;
+  padding: 1rem 0;
+}
+
+.contents ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem 1.15rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.contents li {
+  margin: 0;
+}
+
+.steps {
+  max-width: 25rem;
+  margin: 1.75rem 0;
+  padding: .5rem 1rem .5rem 2.7rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.steps li {
+  padding: .55rem .1rem;
+}
+
+.steps li + li {
+  border-top: 1px solid var(--line);
+}
+
+.steps li::marker {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.figure {
+  margin: 1.4rem 0 2.1rem;
+}
+
+.figure a {
+  border-radius: 12px;
+  display: block;
+  background: none;
+}
+
+.figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.figure a:focus-visible,
+.contents a:focus-visible,
+.ctas a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.figure figcaption {
+  color: var(--muted);
+  font-size: .875rem;
+  line-height: 1.5;
+  margin-top: .65rem;
+}
+
+.cover {
+  margin: 0 0 2.4rem;
+}
+
+.cover a > div {
+  margin-bottom: 0;
+}
+
+.cover img {
+  height: 100%;
+  border: 0;
+}
+
+.planTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .95rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.planTable th,
+.planTable td {
+  text-align: left;
+  padding: .65rem .45rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.planTable thead {
+  background: var(--panel);
+}
+
+.faq > div {
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .7rem;
+  margin-top: 1.4rem;
+}
+
+.ctas a {
+  background-image: none;
+}
+
+.ctas a:last-child {
+  color: var(--text);
+}
+
+.guide .ctas a:first-child {
+  color: #1d130d;
+  background: var(--accent);
+}
+
+.guide .ctas a:last-child {
+  background: var(--surface);
+  margin-left: 0;
+}
+
+.guide pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

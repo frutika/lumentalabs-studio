@@ -1,4 +1,5 @@
 import { ImageResponse } from 'next/og';
+import { notFound } from 'next/navigation';
 import { ogFonts } from '../../../../components/OgCard';
 import { ogCoverArt } from '../../../../components/OgCover';
 import { allPosts, postFor, postLang, getDict, DEFAULT_LOCALE } from '../../../../../content';
@@ -9,16 +10,19 @@ export const contentType = 'image/png';
 export const alt = `${site.name} blog`;
 
 // Same set the page route builds: one image per post, under its own prefix.
+const includeDrafts = process.env.LUMENTA_BLOG_PREVIEW === '1';
+
 export function generateStaticParams() {
-  return allPosts()
+  return allPosts({ includeDrafts })
     .filter((post) => postLang(post) !== DEFAULT_LOCALE)
     .map((post) => ({ lang: postLang(post), slug: post.slug }));
 }
 
 export default async function Image({ params }) {
   const { lang, slug } = await params;
-  const post = postFor(slug);
-  const title = post?.title || site.name;
+  const post = postFor(slug, { includeDrafts });
+  if (!post || postLang(post) !== lang || lang === DEFAULT_LOCALE) notFound();
+  const title = post.title;
   const eyebrow = `${site.name} — ${getDict(lang).blogPage.eyebrow}`;
 
   const art = await ogCoverArt(post);
