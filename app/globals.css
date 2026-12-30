@@ -737,16 +737,12 @@ a.card.linked.cover-card { padding: 0; overflow: hidden; display: flex; flex-dir
 }
 .announce {
   display: inline-flex; align-items: center; gap: 10px; max-width: 100%;
-  min-height: 44px; padding: 6px 14px 6px 6px; text-align: left;
+  min-height: 44px; padding: 6px 14px; text-align: left;
   border: 1px solid rgba(243, 240, 232, .1); border-radius: 999px;
   background: rgba(20, 19, 17, .6); backdrop-filter: blur(8px);
   font-size: 13px; color: var(--muted); text-decoration: none;
 }
 .announce:hover { color: var(--text); border-color: var(--faint); }
-.announce-tag {
-  flex: none; font-family: var(--mono); font-size: 11px; padding: 3px 8px;
-  border-radius: 999px; background: var(--chip); color: var(--accent);
-}
 .hero h1 { margin: 40px auto 0; max-width: none; font-size: inherit; line-height: 1; letter-spacing: 0; }
 /* The keyword line: what the page is about, kept in the h1 for search. */
 .h1-kicker {

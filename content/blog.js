@@ -86,11 +86,11 @@ const posts = [
       { h2: '5. Tko ima zadnju riječ, AI ili čovjek?' },
       { p: 'Slab odgovor: „AI je jako točan.”' },
       {
-        p: 'Naš odgovor: AI griješi. Mutnu fotografiju može pročitati krivo, baš kao i čovjek. Zato ga koristimo samo za ono što piše u ponudi, a rezultat AI obrade ne objavljuje se sam od sebe: odobrenje ostaje kod vas. U DocuFlow AI-ju prije zatvaranja mjeseca na vrhu vidite dokumente koji traže pogled: AI nesiguran u iznos, nedostaje OIB, mogući duplikat. Knjigovođa uz tablicu za uvoz dobiva i sve originale.',
+        p: 'Naš odgovor: AI griješi. Mutnu fotografiju može pročitati krivo, baš kao i čovjek. Zato ga koristimo samo za ono što piše u ponudi, a rezultat AI obrade ne objavljuje se sam od sebe: odobrenje ostaje kod vas. U aplikaciji Lumenta Business možete pregledati izdvojene podatke uz original i ispraviti ih prije odobrenja.',
       },
       { h2: 'Zašto baš ova pitanja' },
       {
-        p: 'Jer smo ih prvo morali postaviti sami sebi. DocuFlow AI prima račune paušalnih obrta i malih tvrtki: eRačune, ali i fotografije, skenove i PDF-ove. Počeli smo ga graditi prateći Fiskalizaciju 2.0, dok se još nije znalo kako će točno raditi. Tko radi s tuđim računima, odgovore mora imati prije prve linije koda.',
+        p: 'Jer smo ih prvo morali postaviti sami sebi. Lumenta Business preuzima podržane ulazne eRačune od posrednika i obrađuje fotografije, skenove i PDF račune. Počeli smo ga graditi prateći Fiskalizaciju 2.0, dok se još nije znalo kako će točno raditi. Tko radi s tuđim računima, odgovore mora imati prije prve linije koda.',
       },
       {
         p: 'Ako razmišljate o AI-ju u svom poslu, postavite ovih pet pitanja svom ponuđaču. A ako želite, postavite ih i nama.',
@@ -100,7 +100,7 @@ const posts = [
         links: [
           { text: 'Sigurnost i podaci', href: '/hr/security', note: 'puni odgovori: rokovi, pružatelji, što se događa kad suradnja završi' },
           { text: 'AI obrada računa: što stvarno može, a što i dalje morate vi', href: '/hr/blog/ai-obrada-racuna', note: 'pet pitanja o samom alatu, ne o podacima' },
-          { text: 'DocuFlow AI: kako radi i kako je nastao', href: '/hr/work/docuflow-ai' },
+          { text: 'Lumenta Business: AI obrada dokumenata i ulazni eRačuni', href: '/hr/work/docuflow-ai' },
         ],
       },
     ],
@@ -120,11 +120,11 @@ const posts = [
       'eRačunu AI ne treba, a skenu treba i provjera. Gdje AI obrada računa štedi sate, a gdje pogrešan podatak izgleda jednako uvjerljivo kao točan.',
     body: [
       {
-        p: 'Ako vodite malu tvrtku ili obrt, vjerojatno ste čuli da će AI „sam riješiti račune”. Dio toga je točan. Drugi dio je obećanje koje vas može koštati kod knjigovođe. Pišemo iz vlastitog iskustva: gradimo DocuFlow AI, alat koji čita ulazne račune, pa vidimo gdje to radi dobro, a gdje zapinje.',
+        p: 'Ako vodite malu tvrtku ili obrt, vjerojatno ste čuli da će AI „sam riješiti račune”. Dio toga je točan. Drugi dio je obećanje koje vas može koštati kod knjigovođe. Pišemo iz iskustva razvoja aplikacije Lumenta Business, koja obrađuje ulazne račune: vidimo gdje AI radi dobro, a gdje zapinje.',
       },
       { h2: 'Prvo razdvojite dvije vrste računa' },
       {
-        p: 'Od 1. siječnja 2026. poslovni subjekti u Hrvatskoj, uključujući paušalne obrte, obvezni su primati eRačune. eRačun nije PDF, nego strukturirani dokument: dobavljač, iznos, PDV i datumi već stoje u svojim poljima. Njega AI ne treba čitati, jer nema što pogađati. U DocuFlowu eRačuni zato uopće ne prolaze AI obradu.',
+        p: 'eRačun je strukturirani dokument. Dobavljač, iznos, PDV i datumi već stoje u svojim poljima. Kad Lumenta Business preuzme podržani ulazni eRačun od posrednika, koristi te podatke izravno, bez AI obrade.',
       },
       {
         p: 'Problem je sve ostalo: račun s benzinske plaćen karticom, faktura inozemnog dobavljača u PDF-u, fotografija zgužvanog isječka. Obavezni eRačun to nije uklonio, pa mala tvrtka danas ima dvije hrpe umjesto jedne. AI obrada računa ima smisla upravo za tu drugu hrpu.',
@@ -147,13 +147,13 @@ const posts = [
       },
       { quote: 'Pitanje nije je li AI točan. Pitanje je što se događa kad nije.' },
       {
-        p: 'Zato dobar alat ne skriva nesigurnost. Pokazuje koliko je siguran u pojedini podatak, drži original uz izvučene vrijednosti i ostavlja vama zadnju riječ. Provjera traje nekoliko sekundi po računu, što je i dalje puno manje od prepisivanja.',
+        p: 'Zato dobar alat ne skriva nesigurnost. Pokazuje koliko je siguran u pojedini podatak, drži original uz izvučene vrijednosti i ostavlja vama zadnju riječ. Uz original možete provjeriti izdvojeni podatak bez ponovnog ručnog unosa.',
       },
       { h2: 'Što AI ne smije raditi sam' },
       {
         ul: [
-          'Slati ili plaćati bez vaše potvrde. U DocuFlowu podsjetnik za plaćanje odlazi tek kad ga odobrite.',
-          'Fiskalizirati primitak eRačuna. To radi vaš informacijski posrednik ili MikroeRačun.',
+          'Slati ili plaćati bez vaše potvrde. U aplikaciji Lumenta Business podsjetnik za plaćanje odlazi tek kad ga odobrite.',
+          'Fiskalizirati primitak eRačuna. Za to koristite uslugu svog informacijskog posrednika ili MikroeRačun prema primjenjivim uvjetima.',
           'Birati KPD šifre umjesto vas. Za njih odgovarate vi, a zakon propisuje kazne za neispravno povezanu šifru.',
           'Zamijeniti knjigovođu. Alat mu može predati uredne podatke i originale, a knjiženje i porezne odluke ostaju njegov posao.',
         ],
@@ -173,15 +173,12 @@ const posts = [
         p: 'Granicu ne određuje veličina tvrtke, nego količina papira. Ako mjesečno imate pet računa, tablica i pola sata posla vjerojatno su dovoljni i alat vam ne treba. Ako ih je nekoliko desetaka i stižu kroz mail, pretinac i mobitel, prepisivanje postaje posao u kojem se greške ne primjećuju.',
       },
       {
-        p: 'Jedna napomena za iduću godinu: od 1. siječnja 2027. subjekti izvan sustava PDV-a moraju eRačune i izdavati drugim poslovnim subjektima u Hrvatskoj. DocuFlow ih izdaje, ali samo za paušalne obrte i samo ako imate račun kod informacijskog posrednika ePoslovanje. DocuFlow složi eRačun i pošalje ga preko vašeg ePoslovanja, koje ga potpisuje, fiskalizira i dostavlja kupcu.',
-      },
-      {
-        p: 'DocuFlow sam nije posrednik i ne fiskalizira. Zato u ePoslovanju mora biti uključena fiskalizacija izlaznih računa, a u FiskAplikaciji dano ovlaštenje posredniku. Izdaju se računi poslovnim subjektima u Hrvatskoj, ne građanima ni stranim kupcima. Ako ste obveznik PDV-a, kroz DocuFlow ne možete izdavati račune. Besplatna alternativa je MikroeRačun.',
+        p: 'Za pregled ulaznih eRačuna u aplikaciji Lumenta Business povežite svoj račun kod podržanog informacijskog posrednika. Posrednik zaprima eRačune prema vašem ugovoru, a aplikacija preuzima podržane dokumente za pregled.',
       },
       {
         links: [
-          { text: 'DocuFlow AI: kako radi i kako je nastao', href: '/hr/work/docuflow-ai', note: 'eRačuni i AI obrada računa na jednom mjestu' },
-          { text: 'Isprobajte DocuFlow', href: 'https://app.lumentalabs.studio', note: 'možete početi besplatno' },
+          { text: 'Lumenta Business: pogledajte funkcionalnosti i pakete', href: '/hr/work/docuflow-ai', note: 'ulazni eRačuni i AI obrada računa na jednom mjestu' },
+          { text: 'Započnite besplatno uz Lumenta Business', href: 'https://app.lumentalabs.studio/signup' },
           { text: 'AI automatizacija poslovnih procesa', href: '/hr/services/ai-automatizacija-poslovanja', note: 'ako vam treba rješenje po mjeri' },
         ],
       },
@@ -499,7 +496,7 @@ const posts = [
         ],
       },
       {
-        p: 'Tako je nastao i DocuFlow. Fiskalizaciju 2.0 pratili smo dok još nije bilo jasno kako će raditi i vidjeli da obavezni eRačun ne pokriva sve: ostaju skenirani, fotografirani i PDF računi. Globalni alati to ne rade za hrvatsko tržište, ne zato što se nitko nije sjetio, nego zato što im je premalo.',
+        p: 'Tako je nastao i Lumenta Business, tada pod imenom DocuFlow AI. Pratili smo Fiskalizaciju 2.0 i vidjeli da uz eRačune ostaju skenirani, fotografirani i PDF računi. Globalni alati to ne rade za hrvatsko tržište, ne zato što se nitko nije sjetio, nego zato što im je premalo.',
       },
       {
         quote: 'Pitanje nije postoji li nešto slično. Pitanje je zašto ne postoji i jeste li vi ti koji taj razlog možete ukloniti.',
@@ -511,7 +508,7 @@ const posts = [
       {
         links: [
           { text: '12 pitanja koja postavimo svakoj ideji prije prve linije koda', href: '/hr/blog/filter-ideja-12-pitanja', note: 'cijeli filter, s primjerima' },
-          { text: 'DocuFlow: kako je nastao', href: '/hr/work/docuflow-ai', note: 'prilika koju je otvorila lokalna prepreka' },
+          { text: 'Lumenta Business: organizacija računa i dokumenata', href: '/hr/work/docuflow-ai', note: 'primjer proizvoda za hrvatsko tržište' },
         ],
       },
     ],

@@ -39,7 +39,7 @@ export default function Footer({ lang }) {
               {f.docuflowChannel}
             </a>
             {/* Backlink is part of the Fiskalopedija+ benefits listing for
-                DocuFlow: keep it followed (no nofollow) and keep the referrer.
+                Lumenta Business: keep it followed (no nofollow) and keep the referrer.
                 A proper name, so the same label in every language. */}
             <a href="https://fiskalopedija.hr/" hrefLang="hr" target="_blank" rel="noopener">
               Fiskalopedija

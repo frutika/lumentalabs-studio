@@ -21,6 +21,7 @@ import {
   faqSchema,
 } from '../../../content/schema';
 import { site } from '../../../site.config';
+import { businessPath, businessSlug } from '../../../content/lumenta-business';
 
 /** "We don't just recommend this. We run on it." → second sentence on its own
     line, in the italic accent. */
@@ -115,9 +116,8 @@ export default function Home({ lang }) {
           <span className="floor" />
         </div>
         <div className="wrap hero-inner">
-          <Link className="announce" href={p('/work/docuflow-ai')}>
-            <span className="announce-tag">{h.announce.tag}</span>
-            {h.announce.text}
+          <Link className="announce" href={p(businessPath)}>
+            {h.announce}
             <Arrow />
           </Link>
           {/* The keyword line stays inside the h1: it is what the page ranks for.
@@ -267,7 +267,7 @@ export default function Home({ lang }) {
           </div>
           <div className="gallery">
             {works.map((w) => {
-              const external = Boolean(w.href);
+              const external = Boolean(w.href) && w.slug !== businessSlug;
               const body = (
                 <>
                   <div className="tile-art" aria-hidden="true"><TileArt slug={w.slug} sample={h.tileSample} /></div>
@@ -276,7 +276,7 @@ export default function Home({ lang }) {
                       <span className="tile-name">
                         {w.name}{external ? <span className="sr"> ({d.a11y.newTab})</span> : null}
                       </span>
-                      <span className={`status${external ? '' : ' internal'}`}>
+                      <span className={`status${w.href ? '' : ' internal'}`}>
                         {w.kind}{external ? <ExternalIcon /> : <Arrow />}
                       </span>
                     </div>
@@ -284,8 +284,7 @@ export default function Home({ lang }) {
                   </div>
                 </>
               );
-              // Live products open the product itself; the internal tool has
-              // nothing public, so it opens its case study instead.
+              // Lumenta Business has a localised sales page with its own sign-up link.
               return external ? (
                 <a key={w.slug} className="tile" href={w.href} target="_blank" rel="noopener noreferrer">
                   {body}

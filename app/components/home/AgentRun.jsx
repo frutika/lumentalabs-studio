@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 
 /**
  * The hero's "live" agent run: a document going in, the agent's steps, and the
- * one action it proposes. It shows DocuFlow AI's flow instead of describing it.
+ * one action it proposes. It illustrates the Lumenta Business review flow.
  *
  * It plays as a loop: the document is scanned, the steps tick off one by one,
  * the proposed action slides in and waits for approval, then it starts again.
@@ -131,20 +131,19 @@ export default function AgentRun({ a }) {
           <div className="run-col wide">
             <p className="run-label">{a.agentLabel}</p>
             <ol className="run-steps">
-              {a.steps.map(([text, time], i) => {
+              {a.steps.map((text, i) => {
                 const state = stateOf(i, stage);
                 return (
                   <li key={text} className={`is-${state}`}>
                     <Icon state={state} />
                     <span className={`run-text${state === 'run' ? ' shimmer' : ''}`}>{text}</span>
-                    <span className="run-time">{state === 'done' ? time : state === 'run' ? '…' : ''}</span>
+                    <span className="run-time">{state === 'run' ? '…' : ''}</span>
                   </li>
                 );
               })}
               <li className={`is-${proposing}`}>
                 <Icon state={proposing} />
                 <span className={`run-text${proposing === 'run' ? ' shimmer' : ''}`}>{a.current}</span>
-                <span className="run-time hot">{proposing === 'run' ? a.liveTag : ''}</span>
               </li>
               <li className={`next${finished ? ' on' : ''}`}>
                 <Icon state={finished ? 'ask' : 'wait'} />

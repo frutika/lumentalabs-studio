@@ -238,6 +238,34 @@ export function faqSchema(lang, path, faq) {
   };
 }
 
+export function softwareSchema(lang, path, item, plans) {
+  const url = urlFor(lang, path);
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    '@id': `${url}#software`,
+    name: item.name,
+    alternateName: 'DocuFlow AI',
+    description: item.description,
+    applicationCategory: 'BusinessApplication',
+    inLanguage: getDict(lang).htmlLang,
+    url,
+    publisher: { '@id': ORG_ID },
+    offers: plans.map(({ name, price }) => ({
+      '@type': 'Offer',
+      name,
+      price,
+      priceCurrency: 'EUR',
+      priceSpecification: {
+        '@type': 'UnitPriceSpecification',
+        price,
+        priceCurrency: 'EUR',
+        billingDuration: 'P1M',
+      },
+    })),
+  };
+}
+
 /**
  * One guide. Article rather than HowTo: Google retired HowTo rich results for
  * ordinary sites, and an Article that is honest about author and publisher is

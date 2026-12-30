@@ -36,7 +36,7 @@ const en = {
     work: {
       title: 'Products we have built',
       description:
-        'Five live products we built and maintain — Bezmaske, Lumenta AI, The Dog Habit, UnmaskedWords and DocuFlow AI — plus Narrator, our multilingual video narration tool.',
+        'Five live products we built and maintain — Bezmaske, Lumenta AI, The Dog Habit, UnmaskedWords and Lumenta Business — plus Narrator, our multilingual video narration tool.',
     },
     contact: {
       title: 'Contact',
@@ -59,7 +59,7 @@ const en = {
       paragraphs: [
         'I am Denis Šehić, and I am behind Lumenta Labs. I have been building digital products for twelve years, the last six specialising in AI and automation.',
         'You talk to me directly. The person who writes your quote also writes the code and takes it to production. No account manager relaying messages, no subcontractors abroad.',
-        'I keep twelve of my own products in production. Eight of them make up the Lumenta AI platform, and the rest stand alone, such as DocuFlow, The Dog Habit, UnmaskedWords and BezMaske. Everything I offer clients went through them first. I do not sell anything I have not kept running myself.',
+        'I keep twelve of my own products in production. Eight of them make up the Lumenta AI platform, and the rest stand alone, such as Lumenta Business, The Dog Habit, UnmaskedWords and BezMaske. Everything I offer clients went through them first. I do not sell anything I have not kept running myself.',
       ],
       cta: 'See what we have built →',
       stats: [
@@ -80,7 +80,7 @@ const en = {
     security: 'Security and data',
     privacy: 'Privacy',
     guides: 'Free guides (HR)',
-    docuflowChannel: 'DocuFlow on WhatsApp (HR)',
+    docuflowChannel: 'Lumenta Business on WhatsApp (HR)',
     status: 'All systems normal',
     weight: 'This page: {kb} KB · loaded in {s} s',
   },
@@ -180,7 +180,7 @@ const en = {
         },
         {
           q: 'How do you show that what you offer works?',
-          a: 'With our own products. We keep twelve of our own products in production, among them Bezmaske, Lumenta AI, The Dog Habit, UnmaskedWords and DocuFlow AI. Everything we offer clients was built on them first, and the live ones can be opened right now.',
+          a: 'With our own products. We keep twelve of our own products in production, among them Bezmaske, Lumenta AI, The Dog Habit, UnmaskedWords and Lumenta Business. Everything we offer clients was built on them first, and the live ones can be opened right now.',
         },
         {
           q: 'What is the difference between automation, integration and an AI solution?',
@@ -194,7 +194,7 @@ const en = {
     },
     // Redesign (2026-10). Everything below is chrome around the copy above:
     // the hero announcement, the labels and the illustrative mini-interfaces.
-    announce: { tag: 'NEW', text: 'DocuFlow AI is live — Fiscalisation 2.0, handled' },
+    announce: 'Lumenta Business — AI document processing and incoming e-invoices',
     wallLabel: 'The gap',
     quoteLabel: 'Practical AI',
 
@@ -215,7 +215,7 @@ const en = {
         narrator: 'voice · subtitles · i18n',
         'lumenta-ai': 'e-commerce copywriting',
         'the-dog-habit': 'self-publishing · YouTube',
-        'docuflow-ai': 'e-invoices · Fiscalisation 2.0',
+        'docuflow-ai': 'AI for documents · incoming e-invoices',
       },
     },
 
@@ -292,32 +292,31 @@ const en = {
       lede: 'Everything we offer clients, we built and proved on our own projects first — the same architecture, the same pipelines, the same standards.',
     },
     agent: {
-      label: 'Example: an AI agent turning an incoming e-invoice into one proposed action',
-      project: 'docuflow-ai',
-      view: 'agent run',
-      example: 'example data',
-      running: 'running',
-      context: 'Fiscalisation 2.0',
+      label: 'Example of PDF invoice processing and a suggested payment reminder',
+      project: 'Lumenta Business',
+      view: 'document processing',
+      example: 'example workflow',
+      running: 'simulation',
+      context: 'PDF invoice',
       inputLabel: 'Input',
       agentLabel: 'Agent',
       outputLabel: 'Proposed action',
-      file: 'e-invoice.pdf',
+      file: 'sample-invoice.pdf',
       steps: [
-        ['Received e-invoice from inbox', '0.3s'],
-        ['Read the PDF — 2 pages', '1.9s'],
-        ['Extracted supplier, OIB, line items, VAT', '1.2s'],
-        ['Checked totals and duplicates', '0.4s'],
+        'PDF invoice added',
+        'AI read the document',
+        'Amount and date extracted',
+        'Details ready for review',
       ],
       current: 'Proposing an action…',
-      liveTag: 'live',
       next: 'Waiting for one approval',
       action: {
-        title: 'Book as expense',
-        fields: [['Supplier', 'Primjer d.o.o.'], ['Amount', '€ 1,240.00'], ['VAT', '25 %'], ['Category', 'Office equipment']],
+        title: 'Set a payment reminder',
+        fields: [['Supplier', 'Primjer d.o.o.'], ['Amount', '€ 1,240.00'], ['Due date', '15 Jan 2027']],
         approve: 'Approve',
         review: 'Review',
       },
-      note: 'One click from a document to a booked expense. The agent does the reading; a person keeps the decision.',
+      note: 'Review the invoice details and approve the reminder if you need it.',
     },
     tileSample: ['A slow-pour ritual in a glass. ', 'Steeped cold for eighteen hours'],
     proof: {
@@ -325,7 +324,7 @@ const en = {
       source: 'Source',
       items: [
         { value: '12,000', text: 'product descriptions in nine days, through Lumenta AI', slug: 'lumenta-ai' },
-        { value: '0', text: 'AI calls spent on an incoming e-invoice in DocuFlow', slug: 'docuflow-ai' },
+        { value: '0', text: 'AI calls for a supported incoming e-invoice imported from a provider', slug: 'docuflow-ai' },
         { value: '5 days', text: 'from idea to Narrator, our multilingual narration tool', slug: 'narrator' },
         { value: '100+', text: 'languages Narrator can voice, with no new tool per language', slug: 'narrator' },
       ],
@@ -595,7 +594,7 @@ const en = {
       intro: [
         'An order arrives in the shop, somebody types it into accounting, then adjusts stock by hand. Every retyped field is a place for an error and an hour that never shows up anywhere.',
         'We connect the systems you already use so data is entered once and the others pick it up — in one direction or both, with a record of every exchange so it is clear where something stuck.',
-        'We do this on our own product every day: DocuFlow AI receives e-invoices automatically through a certified exchange provider, as structured data, with nobody typing anything in.',
+        'We do this on our own product every day: Lumenta Business automatically imports supported incoming e-invoices through a supported e-invoicing provider, as structured data, with nobody typing anything in.',
       ],
       gets: [
         'Data entered once, not three times',
@@ -1151,7 +1150,7 @@ const en = {
       short: 'AI where reading and writing is the work: descriptions for a whole catalogue, narration in every language, documents that process themselves.',
       body: [
         'Thousands of products without descriptions, a video that speaks one language, PDFs somebody retypes by hand. These are the jobs where AI genuinely saves time, because the work is text and language.',
-        'Each of them runs on our own products first: Lumenta AI writes descriptions, Narrator voices video, DocuFlow reads invoices.',
+        'Each of them runs on our own products first: Lumenta AI writes descriptions, Narrator voices video, Lumenta Business reads invoices.',
         'Approval before anything goes out always stays with you.',
       ],
       // Packages with their own pages and prices; this card is their umbrella.
@@ -1241,25 +1240,10 @@ const en = {
     },
     {
       slug: 'docuflow-ai',
-      kind: 'Live product',
-      short:
-        'Incoming documents for small businesses in the era of Croatia\'s Fiscalisation 2.0 — e-invoices arrive on their own, while AI reads PDFs, scans and photos and turns them into an action with one approval.',
-      problem:
-        'We started following Croatia\'s Fiscalisation 2.0 while nobody yet knew quite how it would work or why it was being introduced. Digging deeper, we noticed what the announcements left out: mandatory e-invoicing does not mean the end of paper. A small business still receives PDFs, photographed receipts, scans and cash slips — only now alongside e-invoices. Two worlds, and no tool for both.',
-      built: [
-        'E-invoices arrive automatically through a certified access point (ePoslovanje or doku.hr). The data is already structured, so no AI processing is spent on it.',
-        'Everything else — PDF, scan, photo — is read by AI (Claude), which extracts amounts, due dates, IBAN and tax ID into structured, reviewable data.',
-        'An action engine that suggests the next step — a payment reminder, an accounting task — and only sends it once a person approves it, with a real email behind every approved reminder',
-        'Per-call AI cost tracking built in from day one, so the product knows its own margins before its first customer does',
-        'A security pass most teams skip entirely: an audit of every database function that runs with elevated privileges, closing grants nobody remembered were open',
-      ],
-      result: [
-        'A real e-invoice was sent through the access point\'s test environment, fetched and shown in the app — without a single AI call. "E-invoices at no AI processing cost" is measured, not assumed.',
-        'AI extraction was measured on real photographed and scanned Croatian receipts and payment slips. Uncertain IBAN and tax-ID digits are settled by checksums (mod-97, mod 11-10), not guesswork.',
-        'In production, the whole product in Croatian',
-      ],
-      lesson:
-        'The AI call that reads a document is the easy half. The part that earns trust is everything around it — the review step nothing skips, the cost you can account for, the access you can prove is locked down. And a clear boundary: DocuFlow deliberately does not fiscalise receipt of invoices, because that is the access point\'s legal role. It points the user through that step rather than pretending to take it over.',
+      kind: 'SaaS',
+      title: 'Lumenta Business | AI document processing and e-invoices',
+      description: 'Organise invoices, e-invoices and business documents with AI. Lumenta Business is built for self-employed people and small businesses. Start for free.',
+      short: 'AI invoice processing and incoming e-invoices for self-employed people and small businesses.',
     },
     {
       slug: 'narrator',
